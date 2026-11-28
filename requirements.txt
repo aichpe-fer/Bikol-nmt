@@ -1,0 +1,12 @@
+transformers
+peft
+datasets
+evaluate
+sacrebleu
+accelerate
+torch
+fastapi
+uvicorn
+pandas
+scikit-learn
+matplotlib

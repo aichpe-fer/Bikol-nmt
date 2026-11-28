@@ -36,7 +36,7 @@ pip install -r requirements.txt
 (Table: zero-shot baseline vs LoRA on BLEU, chrF++, TER; latency by token length.)
 
 ## AI tool disclosure
-(Name the tool, what you asked it, and which files it affected.)
+Claude AI is used
 
 ## Limitations
 Synthetic source sentences, single translator, short and templated sentences.

@@ -1,0 +1,4 @@
+,sentences,tokens,types,TTR,mean len,median len,max len
+English,1543.0,9472.0,1801.0,0.1901,6.14,6.0,12.0
+North_Bikol,1543.0,9223.0,2182.0,0.2366,5.98,6.0,16.0
+South_Bikol,1543.0,9215.0,2290.0,0.2485,5.97,6.0,16.0

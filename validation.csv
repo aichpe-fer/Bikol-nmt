@@ -1,0 +1,233 @@
+ID,Category,Split,English,North_Bikol,South_Bikol
+BKL-0001,Greetings & courtesy,validation,"Good morning, how are you today?","Madyag na aga, kamusta ka nintong ardaw?","Marhay na aldaw, kamusta ka ngunyan an aldaw?"
+BKL-0026,Greetings & courtesy,validation,"Never mind, it is not a problem.","Maing anuman, maing problema yun.","Daing anuman, daing problema yun."
+BKL-0028,Greetings & courtesy,validation,Please speak a little slower.,Pwedeng magtaram ka ning huway-huway?,Pwedeng magtaram ka ning luway-luway.
+BKL-0030,Greetings & courtesy,validation,Can you say that again?,Pwedeng utrohon mo yung tinaram mo?,Pwedeng pautro ning tinaram mo?
+BKL-0053,Greetings & courtesy,validation,Thank you for the gift.,Dios mabalos sa regalo.,Dios mabalos sa regalo.
+BKL-0057,Greetings & courtesy,validation,"May I ask your name, please?",Pwedeng mahapot tabi ning pangaran mo?,Pwede mahapot tabi an pangaran mo?
+BKL-0064,Greetings & courtesy,validation,"After you, and I'll follow.","Mainot ka, masunod ako.","Ika muna, masunod ako"
+BKL-0070,Greetings & courtesy,validation,I hope you feel better soon.,Sana madiyag kana daritso.,Sana marahay kana daritso.
+BKL-0076,Greetings & courtesy,validation,It was a pleasure talking with you.,Maugma akong nakahuron taka.,Maugma akong makahuron ka.
+BKL-0081,Greetings & courtesy,validation,"Welcome home, my child.","Dagos ka sa baray, bata ko.",Dagos ka sa harong aki ko.
+BKL-0086,Greetings & courtesy,validation,"Good night, and sleep well.","Goodnight, magkaturog ka ning madyag.","Goodnight, makatulog ka nin marhay."
+BKL-0087,Greetings & courtesy,validation,Please do not worry about me.,Mai ka magamo saako.,Dai ka magamo sakuya.
+BKL-0089,Greetings & courtesy,validation,"Thank you, and God bless your family.",Dios mabalos buda Dios na ang bahala sa pamilya mo.,Dios mabalos buda Dios na ang bahala sa pamilya mo.
+BKL-0091,Greetings & courtesy,validation,Thank you for calling.,Salamat sa pagtawag.,Salamat sa pagtawag.
+BKL-0100,Family & relationships,validation,My uncle owns a small store near the church.,May tindahan sa may simbahan yung tiyo ko.,May tindahan su tiyo ko sa may simbahan.
+BKL-0105,Family & relationships,validation,My wife is a teacher in the barangay school.,Yung agom ko maestra sa eskwelahan sa barangay namo.,Su agom mi maestra sa eskwelahan sa barangay mi.
+BKL-0108,Family & relationships,validation,My daughter loves to sing.,Gustong gusto ning aki kong babaye na magkanta.,Mahilig magkanta an aki kong babaye.
+BKL-0139,Family & relationships,validation,The twins look exactly alike.,Magkahawong yung kambar.,Magkapandok yung duwang kambal.
+BKL-0144,Family & relationships,validation,My father scolded me for coming home late.,Inungahan ako ni papa ta nagparibod ako ning gabsok na.,Pinangisgan ako ni papa ta nag uli ako ning matanga na.
+BKL-0147,Family & relationships,validation,They are saving money for their children's education.,Gatipon sila ning imo para sa pag-adr ning bata nila.,Nagtitipon sinda nin kwarta para sa pag adal kan aki ninda.
+BKL-0158,Family & relationships,validation,They are neighbors and good friends.,Magkapit-bahay sila buda tunay magbarkada.,Magkapit-bahay sinda asin mabarkada ning tunay.
+BKL-0161,Family & relationships,validation,Their marriage is very strong.,Kakinusog ning kasar nila.,Katinibay nin kasar ninda.
+BKL-0167,Family & relationships,validation,My father reads the newspaper every morning.,Gabasa ning dyaryo yung ama ko gada aga.,Gabasa an ama kong nin dyaryo gada aga.
+BKL-0169,Family & relationships,validation,The child is holding his mother's hand.,Gakuputan ning bata yung kamot ning ina nya.,Gakaptan ning aki yung kamot ning ina nya.
+BKL-0174,Family & relationships,validation,Our grandmother gave us some biscuits.,Tig tawan kami ning lola namo ning biscuit.,Tig taw-an kami ning biscuit ning lola nime.
+BKL-0178,Family & relationships,validation,Their whole family went to church together.,Nagpunta sa simbahan yung boung pamilya nila.,Nagpunta sa simbahan ang bilog na pamilya.
+BKL-0180,Family & relationships,validation,We are a close family.,Gakasado kaming pamilya.,Gakasaro kaming pamilya.
+BKL-0186,Food & cooking,validation,I am hungry and I want to eat rice.,Nagursok na ako buda gusto ko magkaon ning humay.,Nagulsok na ako asin gusto ko magkakan nin maluto.
+BKL-0188,Food & cooking,validation,Mother is cooking vegetables with coconut milk.,Galuto ning gulay na may natok ang ina ko.,Galuto nin gulay na gata ang ina mi.
+BKL-0194,Food & cooking,validation,Please pass the soy sauce.,Paabot daw tabi ning tawyo.,Paabot daw tabi ning tawyo.
+BKL-0195,Food & cooking,validation,I do not like spicy food.,Dili ko ning mahaharat na pagkaon.,Habo ko ning mahalat na pagkaon.
+BKL-0201,Food & cooking,validation,We bought fresh crabs from the fisherman.,Nagbakar kami ning bagong alimasag sa para isda.,Nagbakal kami ning bagong alimasag sa parasila.
+BKL-0214,Food & cooking,validation,He drank a glass of cold water.,Nainom sya ning malipot na tubig.,Nainom sya ning malipot na tubig.
+BKL-0215,Food & cooking,validation,I want to taste the new dessert.,Gusto kong namitan yung bagong panghimagas.,Gusto kong namitan yung bagong panghimagas.
+BKL-0217,Food & cooking,validation,The chicken is roasting in the oven.,Igaihaw sa oven yung manok.,Igaihaw sa oven yung manok.
+BKL-0229,Food & cooking,validation,We shared the food with our neighbors.,Nanao kami ning pagkaon sa mga kapit-bahay.,Nanao kami ning pagkaon sa mga kapit-bahay.
+BKL-0242,Food & cooking,validation,The ice cream melted under the sun.,Natunaw yung ice cream sa ardaw.,Natunaw yung ice cream sa aldaw.
+BKL-0243,Food & cooking,validation,He is stirring the pot with a wooden spoon.,Igahalo nya yung galuto nya sa kaldero ning kahoy na sandok.,Igahalo nya yung galuto nya sa kaldero ning kahoy na sandok.
+BKL-0252,Food & cooking,validation,They sell roasted corn along the road.,Gatinda sila ning inihaw na mais sa gilid ning tinampo.,Gatinda sila ning inihaw na mais sa gilid ning tinampo.
+BKL-0261,Food & cooking,validation,Wash your hands before you eat.,Maghugas muna ning kamot bago kumaon.,Maghugas muna kan kamot bago kumaon.
+BKL-0278,Food & cooking,validation,The market sells all kinds of fresh fruits.,Gabos na klase ning prutas na igatinda sa saud ay bago,Gabos na klase ning prutas na igatinda sa saud ay bag-o.
+BKL-0288,"Market, shopping & money",validation,I only have a small amount of money.,Kadaging lang barya ko uya.,Saday lang barya ko igdi.
+BKL-0292,"Market, shopping & money",validation,Here is your change.,Hanto tabi ang uli mo.,Ini tabi ang uli mo.
+BKL-0302,"Market, shopping & money",validation,What time does the store close?,Anong oras gasara yung tindahan?,Anong oras gasarado yung tindahan?
+BKL-0305,"Market, shopping & money",validation,They are selling used clothes at a low price.,Gapabakar sila ning ukay-ukay na bado sa hababang presyo.,Gapabakar sila ning ukay-ukay na bado sa hababang presyo.
+BKL-0322,"Market, shopping & money",validation,We cannot afford a new refrigerator.,Mai ta kaya magbakar ning bagong ref.,Dai ta kaya magbakal ning bagong ref.
+BKL-0343,"Market, shopping & money",validation,I am looking for a cheap place to stay.,Gahanap ako ning baratong istaran.,Gahanap ako ning baratong istaran.
+BKL-0346,"Market, shopping & money",validation,They sell the pili nuts at the roadside.,Gapabakar sila ning pili sa gilid ning tinampo.,Gapabakal sila ning pili sa gilid ning tinampo.
+BKL-0347,"Market, shopping & money",validation,Please keep the change.,Saimo na yung sukli.,Saimo su sukli.
+BKL-0349,"Market, shopping & money",validation,How much do I owe you?,Pila utang ko saimo?,Pila utang ko saimo?
+BKL-0351,"Market, shopping & money",validation,The customer is always right.,Perming tama ang kustomer.,Perming tama ang kustomer.
+BKL-0354,"Market, shopping & money",validation,The store is out of stock.,Mai ng stock ang tindahan.,Dai ng stock ang tindahan.
+BKL-0356,"Market, shopping & money",validation,She is good at managing money.,Maurag sya magpaikot ning imo sa kamot.,Maurag sya magmanage ning kwarta.
+BKL-0358,"Market, shopping & money",validation,Let us save some money for emergencies.,Maglain kita ning imo para sa emergency.,Maglain kita ning kwarta para sa emergency.
+BKL-0359,"Market, shopping & money",validation,I got paid yesterday.,Nagkaikan na ako sahud na ako kahapon.,Nagkaikan na akong sahud kasohapon.
+BKL-0372,"Travel, directions & transport",validation,Where is the bus terminal?,Ahain ang bus terminal?,Asain ang bus terminal?
+BKL-0376,"Travel, directions & transport",validation,Go straight and then turn right.,Deristohon mo sana yan tas maliko ka sa too.,Deristohon mo sana yan tas maliko ka sa too.
+BKL-0377,"Travel, directions & transport",validation,The church is behind the school.,Asa likod ning eskwelahan ang simbahan.,Asa likod ning eskwelahan ang simbahan.
+BKL-0382,"Travel, directions & transport",validation,This jeepney goes to the town proper.,Mapunta tong jeep sa proper ning banwa.,Mapunta ining jeep sa proper ning banwa.
+BKL-0387,"Travel, directions & transport",validation,The plane is delayed because of the weather.,Nadelay yung eroplano dahil sa kalain na panahon.,Nadelay su eroplano dahil sa kalain na panahon.
+BKL-0391,"Travel, directions & transport",validation,I get seasick on long boat rides.,Nalibong ako pagharawig ang biyehe sa dagat.,Nalibong ako pag halawig ang biyehe sa dagat.
+BKL-0403,"Travel, directions & transport",validation,The driver is waiting for more passengers.,Gahurat pa ning pasahero yung bus.,Gahalat pa ning pasahero yung bus.
+BKL-0406,"Travel, directions & transport",validation,The trip was long but beautiful.,Kahinuray ning biyehe pero magayun.,Kainawat ning biyehe pero magayun.
+BKL-0413,"Travel, directions & transport",validation,The road along the coast has a beautiful view.,Kaginayun ning tanawon sa tinampo sa may dagat.,Kaginayun ning tanawon sa tinampo sa may dagat.
+BKL-0425,"Travel, directions & transport",validation,He carries a heavy backpack.,Dara dara nya yung magubat na bag.,Dara dara nya yung magabat na bag.
+BKL-0427,"Travel, directions & transport",validation,I am returning home tomorrow.,Maparibod na ako sa baray namo saaga.,Maparibod na ako sa halong mi sa aga.
+BKL-0433,"Travel, directions & transport",validation,We took many photos along the way.,Dakor kaming nakuhang picture sa dalan.,Dakol kaming nakuhang picture sa dalan.
+BKL-0451,"Travel, directions & transport",validation,Cross the street carefully.,Mag-ingat ka sa pagbaryo sa tinampo.,Maglikay sa pagbalyo sa tinampo.
+BKL-0457,"Travel, directions & transport",validation,The ship was crowded with people going home for the holidays.,Puno ang barko ning mga taho na maparibod sakila ta holiday.,Puno kan tawo ang barko na mauruli sakilang halong para sa holiday.
+BKL-0467,"Travel, directions & transport",validation,The jeepney is not moving because of a flat tire.,Mai na gahiwas yung jeep ta flat na yung gulong.,Dai na gahiwas su jeep ta flat na su gulong.
+BKL-0475,Home & household,validation,The water in the well is clear.,Malinaw ang tubig ugban.,Malinaw an tubig sa balon.
+BKL-0478,Home & household,validation,Please wash the dishes after dinner.,Pakihugasan ning plato pakatapos mamanggi.,Pakihugasan kan plato pakatapos mamanggi.
+BKL-0485,Home & household,validation,I cannot find my keys.,Mai ko mahanap yung susi ko.,Dai ko mahanap yung susi ko.
+BKL-0495,Home & household,validation,The pail is full of water.,Puno ning tubig yung balde.,Panu ning tubig yung balde.
+BKL-0508,Home & household,validation,They rebuilt the roof after the storm.,Tig ayos nila yung atup pakatapos ning bagyo.,Tig ayos ninda yung atup pakatapos ning bagyo.
+BKL-0509,Home & household,validation,The lamp is out of oil.,Naubusan ning gas yung lampara.,Naubusan ning gas yung lampara.
+BKL-0512,Home & household,validation,She hung the laundry on the line.,Tig sampay nya yung nilabhan.,Tig sampay nya su nilabhan.
+BKL-0516,Home & household,validation,Our house has two rooms.,May dawhang kwarto sana ang baray namo.,May duwang kwarto lang ang halong mi.
+BKL-0534,Home & household,validation,The thief entered through the window.,Nag agi sa bintana yung mahabon.,Nag agi sa bintana su mahab-on.
+BKL-0536,Home & household,validation,Please take off your slippers before you come in.,Tangkason mo yung tsinilas mo bago magloog.,Hubadon mo su tsinelas mo baga maglaog.
+BKL-0538,Home & household,validation,Our neighbor lent us a ladder.,Pinasobre kami ning hagdan ning kataning namong baray.,Pinasobre kami ning hagdan ning kataning namong baray.
+BKL-0553,Home & household,validation,The towel is on the hook.,Asa sabitan yung tuwalya.,Asa sab-itan yung tuwalya.
+BKL-0562,Home & household,validation,Put the candles on the table.,Ilaag mo sa lamesa yung kandila.,Ikaag mo sa lamesa su kandila.
+BKL-0564,Home & household,validation,I hear someone walking on the roof.,May nadungog akong gapanaw sa atop.,May nadangog akong galakaw sa atup.
+BKL-0590,School & education,validation,She graduated with honors.,Naggraduate sya ning ikan medal.,Naggraduate sya ning igwang medal.
+BKL-0603,School & education,validation,She reads a book every night.,Gabasa sya ning libro gada ga-bi.,Gabasa sya ning libro gada banggi.
+BKL-0605,School & education,validation,My parents want me to study hard.,Gusto ning magurang ko na mag adar ako ning maayos.,Gusto kan magurang ko na mag adal ako ning maayos.
+BKL-0610,School & education,validation,The teacher is very strict but fair.,Kainistrikto ning maestra pero patas.,Kainistrikto ning maestra pero patas.
+BKL-0623,School & education,validation,The older students help the younger ones.,Gatabangn ning mga gurang ng estudyante ang mga batang estudyante.,Gatuwang ning gurang na estudyante an mga aki pang mga estudyante.
+BKL-0625,School & education,validation,Do not cheat in the exam.,Mai ka magdaya sa exam.,Dai ka magdaya sa exam.
+BKL-0626,School & education,validation,Reading is important for learning.,Mahalaga ang pagbasa sa pageskwela.,Mahalaga an pagbasa sa pageskwela.
+BKL-0629,School & education,validation,Please submit your project on Monday.,Pakipasa ning project mo sa lunes.,Pakipasa an project mo sa lunes.
+BKL-0631,School & education,validation,He tutors the children of our neighbor.,Gaturuan nya ang bata ning kataning na baray namo.,Gatukduan nya ang aki nin kapit-bahay nime.
+BKL-0633,School & education,validation,They built a new classroom for the pupils.,Nagtindog sila ning bagong classroom para sa mga estudyante.,Naggibo sinda ning bagong classroom para sa mga estudyante.
+BKL-0638,School & education,validation,Please line up for the flag ceremony.,Magpila tabi para sa flag ceremony.,Magpila tabi para sa flag ceremony.
+BKL-0646,School & education,validation,I got a perfect score on my test.,Nakakuha ako ning perfect na score sa exam.,Nakakuha ako nin perfect score sa exam.
+BKL-0660,School & education,validation,She won first place in the spelling bee.,Nanggana sya ning inot pwesto sa spelling bee.,Nanggana sya ning inot pwesto sa spelling bee.
+BKL-0664,School & education,validation,The children came to school wearing raincoats.,Nagloog ang mga bata ning nakakapote.,Naglaog ang mga aki ning nakakapote.
+BKL-0669,Work & livelihood,validation,The fishermen caught many fish today.,Nakadakop ning dakor na isda ang mga paraisda.,Nakadakop ning dakol na sila ang mga parasila.
+BKL-0670,Work & livelihood,validation,The farmer is planting rice in the field.,Gatakdog ang mga parauma.,Gatanom ning paray ang mga parauma.
+BKL-0672,Work & livelihood,validation,She weaves mats from dried leaves.,Gahabi sya ning banig gamit ang dugang na dahon.,Gahabi sya ning banig gamit ang alang na dahon.
+BKL-0674,Work & livelihood,validation,He works as a driver.,Driver ang trabaho nya.,Driver ang trabaho nya.
+BKL-0689,Work & livelihood,validation,He plows the field with a carabao.,Gaarado nya yung uma gamit ang karbaw.,Gaarado nya su uma gamit ang karbaw.
+BKL-0692,Work & livelihood,validation,I work from Monday to Saturday.,Gatrabaho ako puno ning lunes hanggang sabado.,Gatrabaho ako puon kan lunes hanggang sabado.
+BKL-0695,Work & livelihood,validation,The fishermen mend their nets on the shore.,Tigatahi ning mga paraisda ang sakilang lambat sa baybayon.,Tigatahi ning mga parasila ang sakilang lambat sa baybayon.
+BKL-0696,Work & livelihood,validation,The farm is far from the town.,Harayo ang uma sa banwa.,Harayo ang uma sa banwa.
+BKL-0699,Work & livelihood,validation,They raise pigs and chickens.,Gaataman sila ning orig buda mardos.,Gaataman sinda ning orig asin manok.
+BKL-0713,Work & livelihood,validation,I receive my pay on the fifteenth.,Nakukuha ko ang sweldo gada kinsenas.,Nakuka ko ang sweldo gada kinsenas.
+BKL-0720,Work & livelihood,validation,The miner works underground.,Sa ilarom ning labo gatrabaho ang paramina.,Sa ilalom nin daga gatrabaho ang paramina.
+BKL-0728,Work & livelihood,validation,The trader came to buy our copra.,Nagpunta saamo yung parabakar nig kopra.,Nagduman samuya su parabakal ning kopra.
+BKL-0751,Work & livelihood,validation,She was promoted last month.,Napromote sya nung nakaaging buran.,Napromote sya kasu nakaaging bulan.
+BKL-0757,Work & livelihood,validation,"After work, we rest under the tree.",Pakatapos ning trabaho nagpahingaro kami sa ilarom ning puno.,Pakatapos ning trabaho nagpahingalo kami sa ilalom ning puno.
+BKL-0759,"Weather, typhoon & disaster",validation,The sky is dark and cloudy.,Madurom ang langit buda makulimlin.,Madulom ang langit buda makulimlin.
+BKL-0768,"Weather, typhoon & disaster",validation,The waves are very big today.,Kasarig ang mga alon ninto,Darakula ang mga alon ngunyan.
+BKL-0782,"Weather, typhoon & disaster",validation,The crops were destroyed by the strong wind.,Nauyag ang mga paninaman dahil sa bagyo.,Nauyag ang mga paninaman dahil sa bagyo.
+BKL-0785,"Weather, typhoon & disaster",validation,The road is flooded.,Baha ang tinampo.,Baha ang tinampo.
+BKL-0788,"Weather, typhoon & disaster",validation,The evacuation center is full.,Puno na ang evacuation center.,Panu na ang evacuation center.
+BKL-0791,"Weather, typhoon & disaster",validation,Typhoons visit our island every year.,Igabisita permi ning bagyo ang probinsya namo.,Igabisita permi ning bagyo ang probinsya nime.
+BKL-0802,"Weather, typhoon & disaster",validation,The clouds are moving fast.,Mahirit maghiro yung mga ulap.,Malisto maghiro ang mga ulap
+BKL-0809,"Weather, typhoon & disaster",validation,The morning fog covered the hills.,Tinambunan ning hamog yung burod.,Tinambunan kaso hamog su bulod.
+BKL-0817,"Weather, typhoon & disaster",validation,It is dangerous to swim during a storm.,Delikado maglangoy habang may bagyo.,Delikado maglangoy habang may bagyo.
+BKL-0821,"Weather, typhoon & disaster",validation,The typhoon weakened as it moved away.,Galuya yung bagyo habang paparayo.,Galuya su bagyo habang paparayo.
+BKL-0826,"Weather, typhoon & disaster",validation,We watched the lightning from the window.,Igapanood namo sa binta yung kidlat.,Igapanood mi su kidlat sa bintana.
+BKL-0828,"Weather, typhoon & disaster",validation,The sun finally came out.,Nagbutwa man sa wakas ang ardaw.,Nagluwas man sa wakas ang aldaw.
+BKL-0844,"Weather, typhoon & disaster",validation,The community works together after every disaster.,Gatarabangan ang komunidad pakatapos ning kalamidad.,Gaturuwangan ang komunidad pakatapos ning kalamidad.
+BKL-0851,Health & body,validation,Drink a lot of water.,Mag inom ka ning kadakor na tubig.,Mag inom ka ning kadakol na tubig.
+BKL-0853,Health & body,validation,My leg is swollen.,Namaga yung siki ko.,Namaga su bitis ko.
+BKL-0854,Health & body,validation,I cut my finger with a knife.,Nagutgot ko ning kutsilyo yung turdo ko.,Nahiwa ko ning kutsilyo tuldo.
+BKL-0855,Health & body,validation,The wound is bleeding.,Gadugo yung nina.,Gadugo su lugad.
+BKL-0859,Health & body,validation,My tooth hurts.,Mahapdos ang tingo ko.,Mahapdos ang ngipon ko.
+BKL-0864,Health & body,validation,My eyes are red.,Kapinula na ning marsok ko.,Kapinula na ning mata ko.
+BKL-0868,Health & body,validation,Eat more vegetables and fruits.,Magkaon ka ning dakor na gulay buda prutas.,Magkakan ka ning gulay asin prutas.
+BKL-0877,Health & body,validation,He is recovering from his illness.,Gapaumay pa sya sa pagkasakit nya.,Gapaumay pa sya sa helang.
+BKL-0895,Health & body,validation,The child is afraid of the injection.,Takot sa tudok ang bata.,Takot sa injection ang aki.
+BKL-0912,Health & body,validation,Do not scratch the wound.,Mai mo kagawon yung nina.,Dai mo pagkamuton su lugad.
+BKL-0921,Health & body,validation,I washed my face and brushed my teeth.,Naglabar ako buda nagsipilyo ning tingo.,Naghilamos ako asing nag sipilyo ning ipin.
+BKL-0931,Health & body,validation,Stay home if you are sick.,Sa baray ka sana kung may namati ka.,Sa halong ka sana kung may namati ka.
+BKL-0932,Health & body,validation,Good food keeps the body strong.,Ang madyag na pagkaon igapakusog ang ginhawa.,Ang marhay na pagkaon yapakusog ang payo.
+BKL-0938,"Time, dates & numbers",validation,Today is Monday.,Lunes nintong ardaw.,Lunes ngunyan na aldawa.
+BKL-0939,"Time, dates & numbers",validation,Tomorrow is a holiday.,Holiday sa aga.,Holiday sa aga.
+BKL-0947,"Time, dates & numbers",validation,He has been here for two days.,Dawhang ardaw sya uya.,Duwang aldaw sya uya.
+BKL-0957,"Time, dates & numbers",validation,I will return in a month.,Mabarik ako pakatapos ning sadong buran.,Mabarik ako pakatapos ning sarong bulan.
+BKL-0958,"Time, dates & numbers",validation,It happened a long time ago.,Huray ng panahon yun nangyari.,Awat ng panahon ito nangyari.
+BKL-0964,"Time, dates & numbers",validation,We came too late.,Nalate kita ning abot.,Nalate kita ning abot.
+BKL-0970,"Time, dates & numbers",validation,Next month is the fiesta.,Sa sunod na buran na yung fiesta.,Sa sunod na bulan na su fiesta.
+BKL-0972,"Time, dates & numbers",validation,I will finish this in a day.,Tatapuson ko to bago matapos ang ardaw.,Tatapuson ko ini bago matapos ang aldaw.
+BKL-0995,"Time, dates & numbers",validation,The store opens at eight and closes at six.,Alas otso gabukas ang tindahan buda alas sais gasara.,Alas otso gabukas ang tindahan asin alas sais gasara.
+BKL-1001,"Time, dates & numbers",validation,It is the last day of school.,Huring ardaw na ninto ning eskwela.,Huling aldaw na ini ning eskwela.
+BKL-1013,"Time, dates & numbers",validation,It was already dark when we left.,Madurom na nung naghari kami dun.,Madulom na kasu naghali kami duman.
+BKL-1016,"Time, dates & numbers",validation,He is going to be late.,Mahuhuri syang abot.,Mahuhuri syang abot.
+BKL-1020,"Time, dates & numbers",validation,It is still early.,Amay pa.,Amay pa.
+BKL-1024,Emotions & opinions,validation,I am very happy today.,Maugma ako nintong ardaw.,Maugma ako ngunyan na aldaw.
+BKL-1031,Emotions & opinions,validation,I am worried about my mother.,Nagamo ako sa ina ko.,Nagamo ako sa ina ko.
+BKL-1036,Emotions & opinions,validation,He is very shy.,Masupugon syang grabi.,Masupogon syang maray.
+BKL-1037,Emotions & opinions,validation,She is brave and strong.,Maisog sya buda makusog.,Maisog sya asin makusog.
+BKL-1042,Emotions & opinions,validation,I do not like this place.,Dili ko sa lugar na to.,Habo ko sa lugar na ini.
+BKL-1052,Emotions & opinions,validation,He is very kind.,Kabinoot nya.,Maboot syang maray.
+BKL-1060,Emotions & opinions,validation,I am relieved that you are safe.,Nakahinga ako ning maluwag ta ligtas ka.,Nakahinga ako ning maluwag ta ligtas ka.
+BKL-1066,Emotions & opinions,validation,I feel lazy today.,Naburad ako nintong ardaw.,Nabulad ako ngunyan na aldaw.
+BKL-1075,Emotions & opinions,validation,He laughed loudly.,Nagguro sya ning kusog.,Naggulo sya ning kusog.
+BKL-1081,Emotions & opinions,validation,The food is not good.,Kanilaan ning pagkaon.,Katsinura nin pagkaon.
+BKL-1087,Emotions & opinions,validation,I am thrilled.,Igaganahan ako.,Yaganahan ako.
+BKL-1099,Emotions & opinions,validation,He lost his temper.,Nawaran sya pasensya.,Nawaran sya pasensya.
+BKL-1100,Emotions & opinions,validation,We are all excited for tomorrow.,Excited kami gabos para sa aga.,Excited kami gabos para sa aga.
+BKL-1101,Emotions & opinions,validation,It is a pity that you cannot come.,Sayang man na mai ka makapunta.,Sayang man na dai ka makapunta.
+BKL-1118,"Community, government & church",validation,The town hall is near the market.,Harani sa saud ang munisipyo.,Halani sa saud ang munisipyo.
+BKL-1126,"Community, government & church",validation,The elders told stories about the old days.,Gaistoya ang mga gurang tungkol sa mga nakaaging panahon.,Gaistoya ang mga gurang tungkol sa mga nakaaging panahon.
+BKL-1130,"Community, government & church",validation,The police are guarding the plaza.,Gabantayan ning mga pulis ang plaza.,Gabantayan nin mga pulis ang plaza.
+BKL-1131,"Community, government & church",validation,The new road was funded by the province.,Tigpondohan ning probinsya ang bagong tinampo.,Tigpondohan ning probinsya an bagong tinampo.
+BKL-1138,"Community, government & church",validation,Everyone has the right to vote.,May karapatan ang gabos na magboto.,May karapatan an gabos na magboto.
+BKL-1139,"Community, government & church",validation,Please register to vote.,Magrehistrotabi para bumoto.,Magrehistro tabi para bumoto.
+BKL-1153,"Community, government & church",validation,We lit candles at the church.,Nagpatinte kami ning kandila sa simbahan.,Nagsindi kami ning kandila sa simbahan.
+BKL-1154,"Community, government & church",validation,The priest gave a sermon about kindness.,Natao ning sermon ang padi tungkol sa kabootan.,Nagtao ning sermon ang padi manugod sa kabootan.
+BKL-1157,"Community, government & church",validation,He was elected as the new captain.,Naggana sa bilang bagong kapitan.,Naggana sa bilang bagong kapitan.
+BKL-1168,"Community, government & church",validation,The tourists enjoyed the local festival.,Nag ugma ang mga turista sa lokal festival.,Nag ugma ang mga turista sa lokal festival.
+BKL-1172,"Community, government & church",validation,The people of Catanduanes are friendly and hardworking.,Ang mga taho sa catanduanes ay maboboot buda mahihigos.,Ang mga tawo sa catanduanes ay maboboot asin mahihigos.
+BKL-1177,"Community, government & church",validation,A parade was held in the town.,Ikan ning parada sa banwa.,Igwa ning parada sa banwa.
+BKL-1191,"Community, government & church",validation,A leader must serve the people.,Dapat pagsilbiran ning lider ang mga taho.,Dapat na pagserbihan nin lider ang tawo.
+BKL-1195,"Community, government & church",validation,We need to protect our elders and children.,Kaipuhan tang protektahan ang saatong mga gurang buda bataan.,Kaipuhan tang protektahan an satuyang mga gurang asing mga kaakian.
+BKL-1197,Nature & environment,validation,The beach has white sand.,May puting baybay ang baybayon.,May puting baybay ang baybayon.
+BKL-1205,Nature & environment,validation,There are many stars in the sky tonight.,Kadinakor ning bituon sa langit nintong gabi.,Kadakol ning bituon sa langit ngunyan na banggi.
+BKL-1209,Nature & environment,validation,The grass is wet with dew.,Labo ang awot ning tu-nog.,Basa tun-og ang awot.
+BKL-1213,Nature & environment,validation,The waterfall is very high.,Kanirangkaw ning talon.,Halangkawon ang talon.
+BKL-1221,Nature & environment,validation,The butterflies are in the garden.,Asa gardin ang mga paru paru.,Asa gardin ang mga paru paru.
+BKL-1225,Nature & environment,validation,The dolphins are playing near the boat.,Gapninyaw ang mga dolfin harani sa bangka.,Gakawat an mga dolfin halani sa bangka.
+BKL-1248,Nature & environment,validation,The hot spring is warm.,Mainit ang mainit na burabod.,Mainit ang mainit na burabod.
+BKL-1268,Nature & environment,validation,The land is rich in natural resources.,Mayaman ang labo sa natural na yaman.,Mayaman ang daga sa natural na yaman.
+BKL-1269,Nature & environment,validation,Nature provides everything we need.,Gatao ning kalikasan ang gabos na kaipo ta.,Gatao ning kalikasan an gabos na kaipo nita.
+BKL-1275,Nature & environment,validation,The old tree is more than a hundred years old.,Sobra sanggatos na taon ang gurang na puno.,Sobra sa sanggatos ng taon an gurang na puno.
+BKL-1276,Nature & environment,validation,The forest provides wood and food.,Gatao ang kabukidan ning kahoy buda pagkaon.,Gatao ang kabukidan nin kahoy asin pagkaon.
+BKL-1277,Technology & communication,validation,Please call me later.,Pakitawagan ako aban aban.,Pakitawagan ako aban aban.
+BKL-1285,Technology & communication,validation,The radio is playing loud music.,Gatugtog ning makusog na kanta ang radyo.,Gatugtog nin makusog na kanta an radyo.
+BKL-1293,Technology & communication,validation,I received your message.,Nakuha ko na ang mensahe mo.,Nakuha ko na ang mensahe mo.
+BKL-1295,Technology & communication,validation,I am chatting with my friend.,Nakihuron ako sa barkada ko.,Nakihuron ako sa barkada ko.
+BKL-1303,Technology & communication,validation,We use the radio to hear the news.,Gagamit kami ning radyo para magdungog ning balita.,Gagamit kami nin radyo para magdangog ning balita.
+BKL-1306,Technology & communication,validation,The phone is ringing.,Gatunog ang selpon.,Gatanog ang selpon.
+BKL-1308,Technology & communication,validation,Please reply to my message.,Mag simbag sa mensahe ko.,Mag simbag sa mensahe ko.
+BKL-1319,Technology & communication,validation,Her phone number has changed.,Nagbago ang selpon number.,Nagbago ang selpon number.
+BKL-1346,Technology & communication,validation,Our village got internet last year.,Nagkaikan ning internet ang baryo namo nung nakaaging taon.,Nagkaigwa ning internet ang baryo nime kasu nakaaging taon.
+BKL-1347,Technology & communication,validation,She sent a voice message.,Nagsend sya ning voice message.,Nagsend sya ning voice message.
+BKL-1348,Technology & communication,validation,He is trying to fix the antenna.,Gadiyag nya ang antenna.,Gaayos nya an antenna.
+BKL-1354,Technology & communication,validation,The app helps us translate words.,Gatabangan kita ning app sa pag translate ning mga tataramon.,Gatuwangan kita ning app sa pag translate ning mga tatalamon.
+BKL-1362,Technology & communication,validation,Please read the message aloud.,Pakibasa ang mensahe ning makusog.,Pakibasa an mensahe ning makusog.
+BKL-1368,Technology & communication,validation,The link does not work.,Mai gagana yung link.,Dai gagana yung link.
+BKL-1379,Questions,validation,How much is the fare?,Apila pamasahe?,Apila pamasahe?
+BKL-1381,Questions,validation,Whose bag is this?,Kinong bag to?,Kisay na bag ini?
+BKL-1382,Questions,validation,What are you doing?,Anong igagibo mo?,Anong igagibo mo?
+BKL-1387,Questions,validation,Why did you not go to school?,Taun ta mai ka nagloog sa eskwelahan?,Hanta ta dai ka naglaog sa eskwelahan?
+BKL-1390,Questions,validation,Is he your brother?,Pugtong laraki mo yan?,Tugang mong laraki?
+BKL-1399,Questions,validation,Where is the nearest hospital?,Hain ang pinakaharaning hospital?,Sain ang pinakaharaning hospital?
+BKL-1405,Questions,validation,How did you learn Bikol?,Painano ka nakanood ka mag bikol?,Pan-o ka nakanood ning bikol?
+BKL-1413,Questions,validation,Where are the children?,Hain yung mga bata?,Asain su mga aki?
+BKL-1415,Questions,validation,Where were you last night?,Ahain ka kagabi?,Asain ka kagabi?
+BKL-1419,Requests & commands,validation,Come here.,Mag uya ka.,Mag uya ka.
+BKL-1424,Requests & commands,validation,Listen to me.,Magdungog ka saako.,Magdangog ka sakuya.
+BKL-1426,Requests & commands,validation,Be careful.,Mag ingat ka.,Mag ingat ka.
+BKL-1433,Requests & commands,validation,Do not lie to me.,Mai ka magbuwa saako.,Dai ka magbubuwa sakuya.
+BKL-1447,Requests & commands,validation,Tell me the truth.,Magtaram ka ning totoo.,Magtaram ka ning totoo.
+BKL-1455,Requests & commands,validation,Please come with me.,Mag iba ka saako.,Mag iba ka sakuya.
+BKL-1458,Requests & commands,validation,Please do not leave yet.,Mai ka muna maghari.,Dai ka muna maghali.
+BKL-1463,Requests & commands,validation,Please come back tomorrow.,Magbarik ka tabi sa aga.,Magbarik ka tabi sa aga.
+BKL-1469,Requests & commands,validation,Pick up the trash.,Paki purot ning kalat.,Paki pulot ning kalat.
+BKL-1473,Requests & commands,validation,Follow me.,Sumunod ka saako.,Sumunod ka sakuya.
+BKL-1476,Requests & commands,validation,Tie the rope tightly.,Igakod ko ning mahigpit yung lubid.,Ibugkos mo ning mahigpit su lubid.
+BKL-1494,Requests & commands,validation,Ask me anything.,Haputon mo ako ning maski ano.,Haputon mo ako ning maski ano.
+BKL-1503,"Past, present & future events",validation,They built the bridge last year.,Nagibo sila ning tulay nung nakaaging taon.,Nagibo sinda ning tulay kasunakaaging taon.
+BKL-1515,"Past, present & future events",validation,He must go home now.,Dapat magparibod na sya ninto.,Dapat mag-uli na sya ngunyan.
+BKL-1517,"Past, present & future events",validation,You can come with us.,Pwede ka mag iba saamo.,Pwede ka mag iba samuya.
+BKL-1518,"Past, present & future events",validation,He cannot walk without a cane.,Mai sya makapanaw kung maing tungkod.,Dai sya makalakaw kung daing tongkod.
+BKL-1522,"Past, present & future events",validation,"If it rains, we will stay home.","Pag nag-uran, uya sana kita sa baray.","Pag nag-uran, uya sana kita sa baray."
+BKL-1532,"Past, present & future events",validation,"I was hungry, so I ate.",Nagursok na ako kaya nagkaon na ako.,Nagulsok na ako kaya nagkakan na ako.
+BKL-1533,"Past, present & future events",validation,She walked while singing.,Gakanta sya habang gapanaw.,Gakanta sya habang galakaw.

@@ -1,0 +1,4 @@
+Split,Actual rows,Actual share
+train,1080,70.0
+validation,232,15.0
+test,231,15.0

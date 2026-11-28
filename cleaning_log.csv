@@ -1,0 +1,6 @@
+Step,Rows before,Rows after,Note
+Remove HTML / special characters,1543,1543,(0 cells changed)
+Standardize diacritics / quotes / whitespace,1543,1543,(59 cells changed)
+Standardize spelling variants,1543,1543,(0 rules)
+Drop empty rows,1543,1543,
+Remove duplicates,1543,1543,

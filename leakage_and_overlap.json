@@ -1,0 +1,7 @@
+{
+  "seed": 42,
+  "near_dup_test_rows": 0,
+  "near_dup_val_rows": 0,
+  "north_south_jaccard": 0.606,
+  "identical_north_south": 347
+}

@@ -14,7 +14,7 @@ web/         front-end (index.html)
 ```
 
 ## Data
-- 1,5xx aligned sentence pairs: English, Northern Bikol, Southern Bikol.
+- 1,543 aligned sentence pairs: English, Northern Bikol, Southern Bikol.
 - Source: English sentences generated with an AI tool, translated into both Bikol variants by the author. (Update with validation details.)
 - Split: 70 / 15 / 15 (train / validation / test), seed 42, no exact or near-duplicate overlap (see `results/leakage_and_overlap.json`).
 

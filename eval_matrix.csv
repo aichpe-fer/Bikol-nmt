@@ -1,0 +1,7 @@
+Model,Subset,BLEU,chrF++,TER
+Zero-shot baseline,All,18.75,38.18,74.3
+Zero-shot baseline,North,19.02,38.48,74.62
+Zero-shot baseline,South,18.45,37.87,73.99
+Fine-tuned LoRA,All,33.82,51.74,51.61
+Fine-tuned LoRA,North,35.18,52.8,50.63
+Fine-tuned LoRA,South,32.28,50.67,52.59

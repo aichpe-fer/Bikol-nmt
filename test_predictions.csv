@@ -1,0 +1,463 @@
+ID,dialect,src_raw,src,ref,same_ns,pred_lora,pred_baseline
+BKL-0004,north,Dios mabalos tabi sa tabang mo.,north: Dios mabalos tabi sa tabang mo.,Thank you very much for your help.,False,Thank you for your help.,God will be there to help you.
+BKL-0004,south,Dios mabalos tabi sa tuwag mo.,south: Dios mabalos tabi sa tuwag mo.,Thank you very much for your help.,False,God bless you for your prayer.,God is at your side.
+BKL-0005,north,Maing anuman.,north: Maing anuman.,You are welcome.,False,Everything is fine.,Be whatever it is.
+BKL-0005,south,Daing anuman.,south: Daing anuman.,You are welcome.,False,Everything is fine.,Whatever it is.
+BKL-0012,north,Taga siin ka tabi?,north: Taga siin ka tabi?,Where are you from?,False,Where are you from?,Where are you from next door?
+BKL-0012,south,Taga san ka?,south: Taga san ka?,Where are you from?,False,Where are you from?,Where are you from?
+BKL-0014,north,Pilang taon kana?,north: Pilang taon kana?,How old are you?,False,How old are you?,How many years is that?
+BKL-0014,south,Pikang taon kana?,south: Pikang taon kana?,How old are you?,False,How old are you?,What year was it?
+BKL-0015,north,Kahinuray na paran na panahon na mai taka nakita.,north: Kahinuray na paran na panahon na mai taka nakita.,It has been a long time since I last saw you.,False,It has been a long time since you saw me.,Waiting for the perfect time to be seen.
+BKL-0015,south,Kainawat na paran na panahon na dai taka nahiling.,south: Kainawat na paran na panahon na dai taka nahiling.,It has been a long time since I last saw you.,False,It has been a long time since you left.,It's stealing the time that dai taka asked for.
+BKL-0018,north,"Paaram, magbarik ka nanggid utro.","north: Paaram, magbarik ka nanggid utro.","Goodbye, and please come again.",False,Please try again.,Repeat the exercise.
+BKL-0018,south,"Paaram, magbarik ka giraray.","south: Paaram, magbarik ka giraray.","Goodbye, and please come again.",False,Please walk quickly.,Learn to run.
+BKL-0029,north,Mai ko nasabutan yung gataram mo.,north: Mai ko nasabutan yung gataram mo.,I do not understand what you said.,False,I do not understand what you are saying.,I can understand what you're saying.
+BKL-0029,south,Dai ko nasabutan yang gataram mo.,south: Dai ko nasabutan yang gataram mo.,I do not understand what you said.,False,I do not understand what you are saying.,I understand what you're up to.
+BKL-0032,north,Nakataram man ako ning duwaging Bikol.,north: Nakataram man ako ning duwaging Bikol.,I can speak a little Bikol.,False,I know two Bikol people.,I've even heard of the name Bikol.
+BKL-0032,south,Nakataram man ako ning sadit na bikol.,south: Nakataram man ako ning sadit na bikol.,I can speak a little Bikol.,False,I know a little bit about the bicycle.,I have even experienced this bitter feeling.
+BKL-0035,north,Magkaon ka sana tabi dyan.,north: Magkaon ka sana tabi dyan.,Please help yourself to the food.,False,Please eat well.,You should have eaten next to it.
+BKL-0035,south,Magkakan ka sana tabi dyan.,south: Magkakan ka sana tabi dyan.,Please help yourself to the food.,False,Please eat right there.,You should have eaten next to it.
+BKL-0054,north,Kabinoot mo man.,north: Kabinoot mo man.,That is very kind of you.,False,Please tell me what you like.,You hate it.
+BKL-0054,south,Maboot ka man na marhay.,south: Maboot ka man na marhay.,That is very kind of you.,False,Please be kind.,You're too tired to be gay.
+BKL-0068,north,Kamusta man ang pamilya mo?,north: Kamusta man ang pamilya mo?,How is your family?,False,How is your family?,How is your family?
+BKL-0068,south,Kamusta an pamilya mo?,south: Kamusta an pamilya mo?,How is your family?,False,How is your family?,How is your family?
+BKL-0074,north,Karangalan kong nabisto taka.,north: Karangalan kong nabisto taka.,I am honored to meet you.,False,It is a pleasure to meet you.,I'm honored to have you.
+BKL-0074,south,Karangalan kong namidbidan taka.,south: Karangalan kong namidbidan taka.,I am honored to meet you.,False,It is an honor to welcome you.,It's an honor to welcome you.
+BKL-0080,north,Dios mabalos sa masiram na pamanggi.,north: Dios mabalos sa masiram na pamanggi.,Thank you for the nice dinner.,True,Thank you for your kind words.,God will repay the bitter rejection.
+BKL-0080,south,Dios mabalos sa masiram na pamanggi.,south: Dios mabalos sa masiram na pamanggi.,Thank you for the nice dinner.,True,Thank you for your kind words.,God will repay the bitter rejection.
+BKL-0085,north,Gusto mo ning tubig?,north: Gusto mo ning tubig?,Would you like some water?,False,Do you want some water?,Do you want this water?
+BKL-0085,south,Gusto mo nin tubig.,south: Gusto mo nin tubig.,Would you like some water?,False,Do you need water?,You still need water.
+BKL-0111,north,Sa kaibong na tinampo nakaistar yung barkada ko.,north: Sa kaibong na tinampo nakaistar yung barkada ko.,My best friend lives across the street.,False,My friend lives in the middle of nowhere.,My companion was staying in the cottage.
+BKL-0111,south,An pinaka-amigo ko nakaistar sa kaibong na tinampo,south: An pinaka-amigo ko nakaistar sa kaibong na tinampo,My best friend lives across the street.,False,My best friend lives in the middle of nowhere.,My best friend lives in a cottage
+BKL-0112,north,Sya ang ninong ko.,north: Sya ang ninong ko.,He is my godfather.,False,She is my grandmother.,That's what I was hoping for.
+BKL-0112,south,Sya su ninong nime.,south: Sya su ninong nime.,He is my godfather.,False,She is my niece.,That's what we're talking about.
+BKL-0121,north,Nagbarik nung naka aging semana si papa haring abroad.,north: Nagbarik nung naka aging semana si papa haring abroad.,My father returned from abroad last week.,False,My father traveled abroad for a week.,My father spent a week abroad.
+BKL-0121,south,Nagbarik an ama ko kasu nakaaging semana haling abroad.,south: Nagbarik an ama ko kasu nakaaging semana haling abroad.,My father returned from abroad last week.,False,My father used to be abroad for a week.,My father dressed for a week abroad.
+BKL-0124,north,Gustong maging piloto ning pamangkin ko na laraki.,north: Gustong maging piloto ning pamangkin ko na laraki.,My nephew wants to become a pilot.,False,My nephew wants to be a pilot.,My younger brother wanted to be a pilot.
+BKL-0124,south,Gusto maging piloto ning pamangkin kong laraki.,south: Gusto maging piloto ning pamangkin kong laraki.,My nephew wants to become a pilot.,False,My cousin wants to be a pilot.,My cousin wanted to be a pilot.
+BKL-0126,north,Taga kaibong na baryo yung mga ugangan ko.,north: Taga kaibong na baryo yung mga ugangan ko.,My in-laws live in another town.,False,My parents-in-law are from a small village.,My in-laws were from a rural village.
+BKL-0126,south,Taga kaibong na banwa an mga bayaw ko.,south: Taga kaibong na banwa an mga bayaw ko.,My in-laws live in another town.,False,My brothers-in-law are from the rural countryside.,My daughters-in-law are from rural areas.
+BKL-0133,north,Gamata ning amay ang ina ko para magluto ning pamahawan.,north: Gamata ning amay ang ina ko para magluto ning pamahawan.,My mother wakes up early to cook breakfast.,False,My father woke my mother up to cook.,My father woke my mother up to cook this dish.
+BKL-0133,south,Maaga gamata ang ina ko para magluto pamahawan.,south: Maaga gamata ang ina ko para magluto pamahawan.,My mother wakes up early to cook breakfast.,False,My mother gets up early to cook.,My mother got up early to cook dinner.
+BKL-0143,north,Gatabang ko ang ina ko maghugas ning plato.,north: Gatabang ko ang ina ko maghugas ning plato.,I help my mother wash the dishes.,False,I helped my mother wash the dishes.,I helped my mother wash this dish.
+BKL-0143,south,Gatuwangan ko an ina ko maghugas kan plato.,south: Gatuwangan ko an ina ko maghugas kan plato.,I help my mother wash the dishes.,False,I teach my mother to wash dishes.,I let my mother wash your dishes.
+BKL-0151,north,Gahanda ang pamilya namo para sa fiesta.,north: Gahanda ang pamilya namo para sa fiesta.,My family is preparing for the town fiesta.,False,Our family is preparing for the fiesta.,Our family was preparing for the party.
+BKL-0151,south,Gahanda an pamilya mi para sa fiesta.,south: Gahanda an pamilya mi para sa fiesta.,My family is preparing for the town fiesta.,False,Our family is preparing for the fiesta.,Our family prepared for the party.
+BKL-0156,north,Sya ang umok ko buda dawhang taon na kaming magkatrato.,north: Sya ang umok ko buda dawhang taon na kaming magkatrato.,He is my boyfriend and we have been together for two years.,False,She is my niece and we have been photographing for ten years.,This is my sister-in-law we've been photographing for decades.
+BKL-0156,south,Sya an katrato ko asin duwang taon na kami.,south: Sya an katrato ko asin duwang taon na kami.,He is my boyfriend and we have been together for two years.,False,She is my friend and she is two years old.,This is my salt portrait from two years ago.
+BKL-0164,north,Naglipat ning ibang baray yung pamilya.,north: Naglipat ning ibang baray yung pamilya.,The family moved to a new house.,False,The family moved to another village.,This family moved to another country.
+BKL-0164,south,Naglipat ang pamilya ninda ning harong.,south: Naglipat ang pamilya ninda ning harong.,The family moved to a new house.,False,The family moved to Harango.,The family moved to Harong.
+BKL-0165,north,Nagamo yung ina sa pugto kong laraki.,north: Nagamo yung ina sa pugto kong laraki.,My mother is worried about my brother.,False,My mother gave birth to my younger brother.,That mother took my younger brother.
+BKL-0165,south,Nagamo yung ina sa tugang kong laraki.,south: Nagamo yung ina sa tugang kong laraki.,My mother is worried about my brother.,False,My mother called my brother.,That mother had a crush on my grandfather.
+BKL-0175,north,Gatabangan ning batang laraki yung ama nya diyagon yung bangka.,north: Gatabangan ning batang laraki yung ama nya diyagon yung bangka.,The boy is helping his father repair the boat.,False,The boy's father helped restore the boat.,This young man helped his father sail the boat.
+BKL-0175,south,Gatuwangang ning aking laraki yung ama nyang diyagon yung bangka.,south: Gatuwangang ning aking laraki yung ama nyang diyagon yung bangka.,The boy is helping his father repair the boat.,False,My father loves the boat.,My grandfather was the father who sailed the boat.
+BKL-0176,north,Gasukrayan ning babaye yung buhok ning kadagi nyang pugtong babaye.,north: Gasukrayan ning babaye yung buhok ning kadagi nyang pugtong babaye.,The girl is combing her little sister's hair.,False,The woman rests her hair like a woman does.,This woman is wearing the hair of a beautiful woman.
+BKL-0176,south,Gasundayan nin babaye ang buhok kan sadit nyang tugang na babaye.,south: Gasundayan nin babaye ang buhok kan sadit nyang tugang na babaye.,The girl is combing her little sister's hair.,False,The old woman rests her hair.,A woman's hair is shaved by a woman's grief.
+BKL-0185,north,Parauma ang mga magurang ko sa buong buhay nila.,north: Parauma ang mga magurang ko sa buong buhay nila.,My parents were farmers all their lives.,False,My parents were farmers all their lives.,My parents were farmers all their lives.
+BKL-0185,south,Palauma ang mga magurang nya sa buong buhay ninda.,south: Palauma ang mga magurang nya sa buong buhay ninda.,My parents were farmers all their lives.,False,Her parents raised her for the rest of their lives.,His older brothers spent the rest of their lives there.
+BKL-0202,north,Mai na ning asukar sa kusina.,north: Mai na ning asukar sa kusina.,There is no more sugar in the kitchen.,False,There is no sugar in the kitchen.,Let's get this sugar in the kitchen.
+BKL-0202,south,Dai ng asukar sa kusina.,south: Dai ng asukar sa kusina.,There is no more sugar in the kitchen.,False,There is no sugar in the kitchen.,There's sugar in the kitchen.
+BKL-0207,north,Gaburad sila ning isda sa ardaw.,north: Gaburad sila ning isda sa ardaw.,They are drying the fish under the sun.,False,They fish every day.,This fish takes them to the fold.
+BKL-0207,south,Gabulad sinda ning sila sa aldaw.,south: Gabulad sinda ning sila sa aldaw.,They are drying the fish under the sun.,False,They work hard during the day.,They'll be burned during the day.
+BKL-0211,north,Pabayaan mo munang magkarakaga ning bente sigundo ang sabaw.,north: Pabayaan mo munang magkarakaga ning bente sigundo ang sabaw.,Let the soup simmer for twenty minutes.,False,Please let the soap boil properly first.,"First, let the broth soften the soap accordingly."
+BKL-0211,south,Pabayaan mo munang magkalagakaga ning bente sigundo ang sabaw.,south: Pabayaan mo munang magkalagakaga ning bente sigundo ang sabaw.,Let the soup simmer for twenty minutes.,False,Please let the soap boil properly first.,"First, let the broth stir the soap accordingly."
+BKL-0213,north,Kahinangos ning hangop ning dugang na isda.,north: Kahinangos ning hangop ning dugang na isda.,The dried fish smells very strong.,False,There is a longing for more fish.,This craving for more fish.
+BKL-0213,south,Kabinantot ning hangop ning dugang na sila.,south: Kabinantot ning hangop ning dugang na sila.,The dried fish smells very strong.,False,They are thirsty for more.,This year's desire for more of them is growing.
+BKL-0219,north,Barato ang mga bagong pagkaon sa isda saamo.,north: Barato ang mga bagong pagkaon sa isda saamo.,Fresh seafood is cheap in our town.,False,Fresh fish dishes are expensive.,Fresh fish dishes are cheap.
+BKL-0219,south,Barato ang mga bagong pagkaon na sila samuya.,south: Barato ang mga bagong pagkaon na sila samuya.,Fresh seafood is cheap in our town.,False,"The new dishes are expensive, too.",The new foods they enjoy are inexpensive.
+BKL-0225,north,Kapinait ning kape.,north: Kapinait ning kape.,This coffee is too bitter.,True,The coffee is sweet.,This coffee is bitter.
+BKL-0225,south,Kapinait ning kape.,south: Kapinait ning kape.,This coffee is too bitter.,True,The coffee is sweet.,This coffee is bitter.
+BKL-0233,north,Para sa kaardawan ning pugto kong babaye yung cake.,north: Para sa kaardawan ning pugto kong babaye yung cake.,The cake is for my sister's birthday.,False,The cake is for my sister's birthday.,This cake is for my sister's birthday.
+BKL-0233,south,Para sa kaaldawan ning tugang kong babaye yung cake.,south: Para sa kaaldawan ning tugang kong babaye yung cake.,The cake is for my sister's birthday.,False,The cake is for my sister's birthday.,This cake is for my wife's birthday.
+BKL-0237,north,Naglaag si mama ning green na dahon sa sabaw.,north: Naglaag si mama ning green na dahon sa sabaw.,Mother added green leaves to the soup.,False,My mother planted green leaves in the soap.,My mother threw a green leaf in the soap.
+BKL-0237,south,Nagkahang su ina ko ning green na dahon sa sabaw.,south: Nagkahang su ina ko ning green na dahon sa sabaw.,Mother added green leaves to the soup.,False,My mother bought green leaves from the soap.,My mother asked for a green leaf in the soap.
+BKL-0240,north,Gusto ko ning sadong basong mainit na tsokolate.,north: Gusto ko ning sadong basong mainit na tsokolate.,I want a cup of hot chocolate.,False,I want a basket of hot chocolate.,I want this hot chocolate basket.
+BKL-0240,south,Gusto ko ning sarong basong mainit na tsokolate.,south: Gusto ko ning sarong basong mainit na tsokolate.,I want a cup of hot chocolate.,False,I want a basket of hot chocolate.,I want this hot chocolate basket.
+BKL-0246,north,Tig luto namo ang humay sa banga/duray.,north: Tig luto namo ang humay sa banga/duray.,We cooked the rice in a clay pot.,False,We cook rice in a pot.,We didn't cook the dishes.
+BKL-0246,south,Tig luto namo ang humay sa duray.,south: Tig luto namo ang humay sa duray.,We cooked the rice in a clay pot.,False,We cook rice on the roasted rice.,We didn't cook the dishes.
+BKL-0253,north,Gaparakaon sya ning maa-askad na pagkaon.,north: Gaparakaon sya ning maa-askad na pagkaon.,He eats too much salty food.,True,He is feeding hard food.,This can be eaten as a snack.
+BKL-0253,south,Gaparakaon sya ning maa-askad na pagkaon.,south: Gaparakaon sya ning maa-askad na pagkaon.,He eats too much salty food.,True,She is feeding hard food.,This can be eaten as a snack.
+BKL-0255,north,Nag inom kami ning bagong sabaw ning butong.,north: Nag inom kami ning bagong sabaw ning butong.,We drank fresh coconut water.,False,We drank some fresh soap at the bar.,We drank this new soap from this bottle.
+BKL-0255,south,Nag inom kami ning bagong sabaw ning tipong.,south: Nag inom kami ning bagong sabaw ning tipong.,We drank fresh coconut water.,False,We drank fresh coconut soap.,We drank this new type of soap.
+BKL-0256,north,Mas matamis paran ang brown na asukar sa pagkahuna ko.,north: Mas matamis paran ang brown na asukar sa pagkahuna ko.,Brown sugar is sweeter than I expected.,False,Brown sugar is sweeter than mine.,Brown sugar is sweeter than my cooking.
+BKL-0256,south,Mas mahamis paran ang brown na asukar.,south: Mas mahamis paran ang brown na asukar.,Brown sugar is sweeter than I expected.,False,Brown sugar is sweeter than curd.,Brown sugar is sweeter.
+BKL-0263,north,Matamis ang pinya nintong season.,north: Matamis ang pinya nintong season.,The pineapple is very sweet this season.,False,The pineapple is sweet this season.,The pineapple season is sweet.
+BKL-0263,south,Mahamis ang pinya nintong season.,south: Mahamis ang pinya nintong season.,The pineapple is very sweet this season.,False,The pineapple is sweet this season.,The pineapple is sweet this season.
+BKL-0270,north,Malapot buda manatok ang sarsa.,north: Malapot buda manatok ang sarsa.,The sauce is thick and creamy.,True,The sauce is long and sticky.,The sauce is going to be hard to beat.
+BKL-0270,south,Malapot buda manatok ang sarsa.,south: Malapot buda manatok ang sarsa.,The sauce is thick and creamy.,True,The sauce is long and sticky.,The sauce is going to be hard to beat.
+BKL-0282,north,Apila po tong bado?,north: Apila po tong bado?,How much is this shirt?,True,How many clothes are you wearing?,How many clothes?
+BKL-0282,south,Apila po tong bado?,south: Apila po tong bado?,How much is this shirt?,True,How many clothes are you wearing?,How many clothes?
+BKL-0289,north,Amay gabukas ang tindahan.,north: Amay gabukas ang tindahan.,The grocery store opens very early in the morning.,True,The shop is open.,Dad opened the store.
+BKL-0289,south,Amay gabukas ang tindahan.,south: Amay gabukas ang tindahan.,The grocery store opens very early in the morning.,True,The shop is open.,Dad opened the store.
+BKL-0301,north,Paki kilo daw tabi tong isda.,north: Paki kilo daw tabi tong isda.,Please weigh the fish for me.,False,Please give me a few pounds of fish.,It's like we're sitting next to a fish.
+BKL-0301,south,Pwede ipakilo ining sila.,south: Pwede ipakilo ining sila.,Please weigh the fish for me.,False,Please take care of these things.,They can be poisoned.
+BKL-0306,north,Arin yung mas barato?,north: Arin yung mas barato?,Which one is cheaper?,True,Which one is cheaper?,Which is cheaper?
+BKL-0306,south,Arin yung mas barato?,south: Arin yung mas barato?,Which one is cheaper?,True,Which one is cheaper?,Which is cheaper?
+BKL-0309,north,Ikan ka tabi dyan ning mas kadaging size?,north: Ikan ka tabi dyan ning mas kadaging size?,Do you have a smaller size?,False,Will you give me a larger size?,Can you get a bigger size next to that?
+BKL-0309,south,Igwa ka dyan ning mas saday na size?,south: Igwa ka dyan ning mas saday na size?,Do you have a smaller size?,False,Would you like a smaller size?,Would that give you a more straightforward size?
+BKL-0315,north,Kadakor ning taho sa saud pag simba.,north: Kadakor ning taho sa saud pag simba.,The market is crowded on Sundays.,False,There are many people in the house every Sunday.,This is the latest report from Saudi Arabia.
+BKL-0315,south,Kadakol tawo sa saud kapag dominggo.,south: Kadakol tawo sa saud kapag dominggo.,The market is crowded on Sundays.,False,There are many people at the market every Sunday.,There's a lot of people in Saudi Arabia on Sundays.
+BKL-0318,north,Ikita mo kung bago yung sugok.,north: Ikita mo kung bago yung sugok.,Please check if the eggs are fresh.,False,Please see if the stove is new.,See if it's new.
+BKL-0318,south,Ihiling mo kung fresh pa yung sugok.,south: Ihiling mo kung fresh pa yung sugok.,Please check if the eggs are fresh.,False,Please tell me if the rice is fresh.,Ask if it's still fresh.
+BKL-0319,north,Gusto ko magbakar ning loto ticket.,north: Gusto ko magbakar ning loto ticket.,I would like to buy a lottery ticket.,False,I want to buy a lottery ticket.,I want to book this lottery ticket.
+BKL-0319,south,Gusto ko bumakal kang loto ticket.,south: Gusto ko bumakal kang loto ticket.,I would like to buy a lottery ticket.,False,I want to buy a lottery ticket.,I want you to win a lottery ticket.
+BKL-0331,north,Gapabakar ning bukayo yung gurang na babaye.,north: Gapabakar ning bukayo yung gurang na babaye.,The old woman sells coconut candy.,False,The old woman sells coconut milk.,You're going to get the big woman.
+BKL-0331,south,Gapabakal ning bukayo yung gurang na babaye.,south: Gapabakal ning bukayo yung gurang na babaye.,The old woman sells coconut candy.,False,The old woman sells coconut milk.,This woman is fighting you.
+BKL-0336,north,Gibo tong bag sa banwaan namo.,north: Gibo tong bag sa banwaan namo.,This bag is made in our town.,False,The bag is made in our town.,The bag was dropped on our lawn.
+BKL-0336,south,Gibo ining bag sa banwaan nime.,south: Gibo ining bag sa banwaan nime.,This bag is made in our town.,False,This bag is made in our town.,This bag was thrown into the bathroom.
+BKL-0340,north,Pabakar ako ning tatlong pidasong orange.,north: Pabakar ako ning tatlong pidasong orange.,Please give me three oranges.,False,Please give me three pairs of oranges.,I'm going to get these three orange bars.
+BKL-0340,south,Pabakal ako ning tulong pidasong orange.,south: Pabakal ako ning tulong pidasong orange.,Please give me three oranges.,False,Please buy me a pair of oranges.,I'm going to fight this orange help.
+BKL-0344,north,Nagbakar yung turista ning souvenirs.,north: Nagbakar yung turista ning souvenirs.,The tourists bought souvenirs.,False,The tourists bought souvenirs.,The tourist packed souvenirs.
+BKL-0344,south,Nagbakal yung turista ning souvenirs.,south: Nagbakal yung turista ning souvenirs.,The tourists bought souvenirs.,False,The tourists bought souvenirs.,This tourist is fighting for souvenirs.
+BKL-0353,north,Ikan sari-sari store si mama.,north: Ikan sari-sari store si mama.,My mother owns a sari-sari store.,True,My mother owns a small shop.,Mom is a tasty shopkeeper.
+BKL-0353,south,Ikan sari-sari store si mama.,south: Ikan sari-sari store si mama.,My mother owns a sari-sari store.,True,My mother owns a small shop.,Mom is a tasty shopkeeper.
+BKL-0384,north,Amamila ang pasahe sa sunod na banwa?,north: Amamila ang pasahe sa sunod na banwa?,How much is the fare to the next town?,False,Is there a ticket to the next town?,Do you know the ticket to the next hill?
+BKL-0384,south,Gurano ang pasahe sa sunod na banwa?,south: Gurano ang pasahe sa sunod na banwa?,How much is the fare to the next town?,False,How long is the trip to the next town?,How much is the ticket to the next hill?
+BKL-0385,north,Gahari gada aga yung barko papuntang tabaco.,north: Gahari gada aga yung barko papuntang tabaco.,The ferry to Tabaco leaves every morning.,True,The boat goes out to smoke every morning.,The ship was probably heading for tobacco in the morning.
+BKL-0385,south,Gahari gada aga yung barko papuntang tabaco.,south: Gahari gada aga yung barko papuntang tabaco.,The ferry to Tabaco leaves every morning.,True,The boat goes to the market every morning.,The ship was probably heading for tobacco in the morning.
+BKL-0390,north,May nakauntad na po uya?,north: May nakauntad na po uya?,Is this seat taken?,False,Is anyone there yet?,Is there any salt left?
+BKL-0390,south,May nakatukaw na po uya?,south: May nakatukaw na po uya?,Is this seat taken?,False,Is anyone awake yet?,Has anyone woken up?
+BKL-0397,north,Gahanap ning pwedeng surf-an yung mga turista.,north: Gahanap ning pwedeng surf-an yung mga turista.,The tourists are looking for the surfing area.,True,The tourists are looking for a place to surf.,The tourists are looking for a place to surf.
+BKL-0397,south,Gahanap ning pwedeng surf-an yung mga turista.,south: Gahanap ning pwedeng surf-an yung mga turista.,The tourists are looking for the surfing area.,True,The tourists are looking for a place to surf.,The tourists are looking for a place to surf.
+BKL-0404,north,Makitaan na sana kita sa plaza.,north: Makitaan na sana kita sa plaza.,I will meet you at the plaza.,False,I hope to see you at the plaza.,I wish I could see you in the plaza.
+BKL-0404,south,Mahilingan na lang kita sa plaza.,south: Mahilingan na lang kita sa plaza.,I will meet you at the plaza.,False,Let us meet at the plaza.,I'll call you at the plaza.
+BKL-0405,north,Huratan mo na sana ako sa gate.,north: Huratan mo na sana ako sa gate.,Wait for me at the gate.,False,Please bring me to the gate.,I wish you'd sent me to the gate.
+BKL-0405,south,Halatan mo na sana ako sa gate.,south: Halatan mo na sana ako sa gate.,Wait for me at the gate.,False,Please lead me to the gate.,You should've taken me to the gate.
+BKL-0407,north,Mai ako naka-abot sa manila.,north: Mai ako naka-abot sa manila.,I have never been to Manila.,False,I have never been to Manila.,I could have reached Manila.
+BKL-0407,south,Dai pa ako naka-abot sa manila.,south: Dai pa ako naka-abot sa manila.,I have never been to Manila.,False,I have not yet arrived in Manila.,I've even made it to Manila.
+BKL-0414,north,Papunta na kamo sa uma.,north: Papunta na kamo sa uma.,We are on our way to the farm.,True,Please go to the fields.,You're going to the farm.
+BKL-0414,south,Papunta na kamo sa uma.,south: Papunta na kamo sa uma.,We are on our way to the farm.,True,Please go to the fields.,You're going to the farm.
+BKL-0435,north,Pilang oras pag bus?,north: Pilang oras pag bus?,How many hours is it by bus?,True,How long is the bus?,How many hours by bus?
+BKL-0435,south,Pilang oras pag bus?,south: Pilang oras pag bus?,How many hours is it by bus?,True,How long is the bus?,How many hours by bus?
+BKL-0441,north,Kadinaring mawara sa kabukidan.,north: Kadinaring mawara sa kabukidan.,It is easy to get lost in the mountains.,True,Many people are lost in the mountains.,They could get lost in the mountains.
+BKL-0441,south,Kadinaring mawara sa kabukidan.,south: Kadinaring mawara sa kabukidan.,It is easy to get lost in the mountains.,True,Many people are lost in the mountains.,They could get lost in the mountains.
+BKL-0448,north,Gusto ko na magparibod.,north: Gusto ko na magparibod.,I want to go home now.,False,I want to go home.,I want to go for a ride.
+BKL-0448,south,Gusto ko na mag uli.,south: Gusto ko na mag uli.,I want to go home now.,False,I want to go again.,I want to go again.
+BKL-0452,north,Tig sundo ako ning barkada ko sa airport.,north: Tig sundo ako ning barkada ko sa airport.,My friend picked me up at the airport.,False,My friend called me at the airport.,My partner at the airport immediately followed me.
+BKL-0452,south,Tig sundo ako kan barkada ko sa airport.,south: Tig sundo ako kan barkada ko sa airport.,My friend picked me up at the airport.,False,I met my friend at the airport.,I didn't agree with my partner at the airport.
+BKL-0458,north,Masakay ako sa inot na maharing bangka.,north: Masakay ako sa inot na maharing bangka.,I will take the early morning boat.,False,I will ride on a small boat.,I'm going to get on a mighty boat.
+BKL-0458,south,Masakay ako sa inot na malaring bangka.,south: Masakay ako sa inot na malaring bangka.,I will take the early morning boat.,False,I will ride on the first boat.,I'm going to ride a sailing boat.
+BKL-0462,north,Maghurat ka sa waiting shed.,north: Maghurat ka sa waiting shed.,Please wait at the waiting shed.,False,Please wait in the waiting shed.,Surprise the waiting shed.
+BKL-0462,south,Maghalat ka sa waiting shed.,south: Maghalat ka sa waiting shed.,Please wait at the waiting shed.,False,Please wait in the waiting shed.,Spread out to the waiting shed.
+BKL-0466,north,Smooth buda komportable lang ang biyehe.,north: Smooth buda komportable lang ang biyehe.,The ride was smooth and comfortable.,False,The trip was smooth and comfortable.,The journey was smooth and comfortable.
+BKL-0466,south,Smooth asin komportable lang ang biyehe.,south: Smooth asin komportable lang ang biyehe.,The ride was smooth and comfortable.,False,The journey was smooth and comfortable.,The journey was just smooth and comfortable.
+BKL-0474,north,Maing kuryente sa baryo namo.,north: Maing kuryente sa baryo namo.,There is no electricity in our village tonight.,False,There is no electricity in our village.,Little electricity in our village.
+BKL-0474,south,Daing kuryente uya sa baryo mi.,south: Daing kuryente uya sa baryo mi.,There is no electricity in our village tonight.,False,There is no electricity in our village.,There's an old salt power plant in our village.
+BKL-0483,north,Gakaturog yung kurasmag sa untandan.,north: Gakaturog yung kurasmag sa untandan.,Our cat sleeps on the chair.,False,The fisherman is sleeping on the porch.,It's like sleeping on the couch.
+BKL-0483,south,Gakatulog su ikos sa untadan.,south: Gakatulog su ikos sa untadan.,Our cat sleeps on the chair.,False,The fish is sleeping on the mat.,Ickos is sleeping on the couch.
+BKL-0484,north,Gapinturahan nya yung pader namo.,north: Gapinturahan nya yung pader namo.,He is painting the walls of our house.,False,He painted our walls.,He painted our wall.
+BKL-0484,south,Gapinturahan nya yung pader nime.,south: Gapinturahan nya yung pader nime.,He is painting the walls of our house.,False,He is painting on his wall.,He's painting the wall.
+BKL-0494,north,Gaplantsa sya ning bado nya.,north: Gaplantsa sya ning bado nya.,She is ironing the clothes.,True,He is washing his clothes.,That's what she's wearing.
+BKL-0494,south,Gaplantsa sya ning bado nya.,south: Gaplantsa sya ning bado nya.,She is ironing the clothes.,True,He is washing his clothes.,That's what she's wearing.
+BKL-0502,north,Gaiyak pagga-bi yung baby,north: Gaiyak pagga-bi yung baby,The baby cries at night.,False,The baby cries at night.,The baby cries at night
+BKL-0502,south,Gaiyak pagbanggi su baby.,south: Gaiyak pagbanggi su baby.,The baby cries at night.,False,The baby is crying loudly.,The baby cries out.
+BKL-0510,north,Pakilaag yung lamesa harani sa bintana.,north: Pakilaag yung lamesa harani sa bintana.,Please place the table near the window.,False,There is a table near the window.,There was a table near the window.
+BKL-0510,south,Pakilaag kasu lamesa halami sa bintana.,south: Pakilaag kasu lamesa halami sa bintana.,Please place the table near the window.,False,The table is bright outside the window.,A bright tablecloth tastes delicious in the window.
+BKL-0514,north,Inayos nya yung uyag na untadan.,north: Inayos nya yung uyag na untadan.,He fixed the broken chair.,False,He fixed the wrong path.,He repaired the salt mat.
+BKL-0514,south,Inayos nya su uyag tukawan.,south: Inayos nya su uyag tukawan.,He fixed the broken chair.,False,He repaired the house yesterday.,He repaired the salt pan.
+BKL-0519,north,Kaniyuta ning urunan.,north: Kaniyuta ning urunan.,The pillow is soft.,False,The river is very cold.,It's raining cats and dogs.
+BKL-0519,south,Kaniyuta ning ulunan.,south: Kaniyuta ning ulunan.,The pillow is soft.,False,The head is broken.,It's all about the head.
+BKL-0525,north,Manighid ka sa atubangan ning baray.,north: Manighid ka sa atubangan ning baray.,Please sweep the front of the house.,False,Please sit in front of the house.,Stand in front of this building.
+BKL-0525,south,Manighid ka sa atubangan ning halong.,south: Manighid ka sa atubangan ning halong.,Please sweep the front of the house.,False,Please sit in front of the house.,You sit in front of this desk.
+BKL-0535,north,Igalayog ning hangin yung kurtina.,north: Igalayog ning hangin yung kurtina.,The curtains are blowing in the wind.,True,The curtain is blown by the wind.,This wind moves the curtain.
+BKL-0535,south,Igalayog ning hangin yung kurtina.,south: Igalayog ning hangin yung kurtina.,The curtains are blowing in the wind.,True,The curtain is blown by the wind.,This wind moves the curtain.
+BKL-0543,north,Nakaistar sila sa kadaging baray sa gilid ning sarog.,north: Nakaistar sila sa kadaging baray sa gilid ning sarog.,They live in a small house by the river.,False,They live in a small village by the road.,They lived in the many cottages on the edge of this cliff.
+BKL-0543,south,Nakaistar sila sa sadit halong sa gilid ning salog.,south: Nakaistar sila sa sadit halong sa gilid ning salog.,They live in a small house by the river.,False,They live in a small village by the river.,They lived on the edge of this river.
+BKL-0546,north,Kadakor memorya ang lumang baray.,north: Kadakor memorya ang lumang baray.,The old house is full of memories.,False,The old house is full of memories.,The old coin is a memory treasure.
+BKL-0546,south,Kadakol memorya ang lumang halong.,south: Kadakol memorya ang lumang halong.,The old house is full of memories.,False,The old house has a lot of memories.,Old memories are secondary.
+BKL-0547,north,Nagkabit kami ning bagong gripo.,north: Nagkabit kami ning bagong gripo.,We installed a new faucet.,False,We tied up a new mat.,We're attached to this new fluid.
+BKL-0547,south,Nagkahang kami ning bagong gripo.,south: Nagkahang kami ning bagong gripo.,We installed a new faucet.,False,We are looking for a new house.,We needed this new flu.
+BKL-0563,north,Tig lock nya yung purtahan buda hari.,north: Tig lock nya yung purtahan buda hari.,He locked the door and left.,False,He locked the door quickly.,He locked the Buddha king's gate.
+BKL-0563,south,Nilock nya yung purtahan asin hali.,south: Nilock nya yung purtahan asin hali.,He locked the door and left.,False,He locked the door with a hammer.,He locked the salt door.
+BKL-0566,north,Natambunan na ning mga natakdag na mga dahon yung luwasan.,north: Natambunan na ning mga natakdag na mga dahon yung luwasan.,The yard is covered with fallen leaves.,False,The garden is covered with leaves.,These added leaves have been used to protect them.
+BKL-0566,south,Natambunan na ning mga natatang mga na mga dahon yung luwasan.,south: Natambunan na ning mga natatang mga na mga dahon yung luwasan.,The yard is covered with fallen leaves.,False,The garden is covered with leaves.,These distinctive leaves have been cultivated for safety.
+BKL-0576,north,Nakalimutan ko yung notebook ko sa baray.,north: Nakalimutan ko yung notebook ko sa baray.,I forgot my notebook at home.,False,I forgot my notebook at the market.,I forgot my notebook at the counter.
+BKL-0576,south,Nalingwan ko su notebook ko sa halong.,south: Nalingwan ko su notebook ko sa halong.,I forgot my notebook at home.,False,I left my notebook in the closet.,I put my notebook on the counter.
+BKL-0585,north,Kadinakor tinaong gibuhon ning maestra ta.,north: Kadinakor tinaong gibuhon ning maestra ta.,The teacher gave us a lot of homework.,False,The teacher built a house every year.,It was a gift that our teacher had made each year.
+BKL-0585,south,Kadinakol tinaong gibuhon ning maestra ta.,south: Kadinakol tinaong gibuhon ning maestra ta.,The teacher gave us a lot of homework.,False,Our teacher built twelve houses.,It's a hell of a lot of work for our teacher.
+BKL-0587,north,Pumila ning maayos.,north: Pumila ning maayos.,"Stand in line, please.",False,Please count carefully.,Choose this carefully.
+BKL-0587,south,Pumila ning marinas.,south: Pumila ning marinas.,"Stand in line, please.",False,Please buy some eggs.,Select these marinas.
+BKL-0592,north,Hanggang alas singko ning hapon bukas ang library.,north: Hanggang alas singko ning hapon bukas ang library.,The library is open until five o'clock.,True,The library is open until five in the afternoon.,Until five o'clock this afternoon the library is open.
+BKL-0592,south,Hanggang alas singko ning hapon bukas ang library.,south: Hanggang alas singko ning hapon bukas ang library.,The library is open until five o'clock.,True,The library is open until five in the afternoon.,Until five o'clock this afternoon the library is open.
+BKL-0601,north,Tiglimpyahan ning estudyante ang classroom.,north: Tiglimpyahan ning estudyante ang classroom.,The students cleaned the classroom.,True,The students are cleaning the classroom.,This student will clean the classroom.
+BKL-0601,south,Tiglimpyahan ning estudyante ang classroom.,south: Tiglimpyahan ning estudyante ang classroom.,The students cleaned the classroom.,True,The students are cleaning the classroom.,This student will clean the classroom.
+BKL-0627,north,Ikan kaming gulayan sa eskwelahan.,north: Ikan kaming gulayan sa eskwelahan.,We have a school garden.,False,We have a lunch box at the school.,Give us a ride to school.
+BKL-0627,south,Igwa kaming gulayan sa eskwelahan.,south: Igwa kaming gulayan sa eskwelahan.,We have a school garden.,False,The school teaches us everything.,Take us to school.
+BKL-0628,north,Gusto ko maging maestra sa maabot na panahon.,north: Gusto ko maging maestra sa maabot na panahon.,I want to be a teacher someday.,True,I want to be a teacher sometime.,I want to be a teacher in time.
+BKL-0628,south,Gusto ko maging maestra sa maabot na panahon.,south: Gusto ko maging maestra sa maabot na panahon.,I want to be a teacher someday.,True,I want to be a teacher sometime.,I want to be a teacher in time.
+BKL-0634,north,Masakit para saako ang matimatika.,north: Masakit para saako ang matimatika.,Mathematics is difficult for me.,True,Math is hard for me.,Math is painful for me.
+BKL-0634,south,Masakit para saako ang matimatika.,south: Masakit para saako ang matimatika.,Mathematics is difficult for me.,True,Math is hard for me.,Math is painful for me.
+BKL-0635,north,Nagsobre ako ning dictionary sa silid aklatan.,north: Nagsobre ako ning dictionary sa silid aklatan.,I borrowed a dictionary from the library.,True,I checked the dictionary in the library room.,I checked this dictionary in the library room.
+BKL-0635,south,Nagsobre ako ning dictionary sa silid aklatan.,south: Nagsobre ako ning dictionary sa silid aklatan.,I borrowed a dictionary from the library.,True,I checked the dictionary in the library room.,I checked this dictionary in the library room.
+BKL-0639,north,Gaadar sya maggamit nin kompyuter.,north: Gaadar sya maggamit nin kompyuter.,She is learning to use a computer.,False,He knows how to use a computer.,It's like we're using a computer.
+BKL-0639,south,Gaadal sya maggamit nin kompyuter.,south: Gaadal sya maggamit nin kompyuter.,She is learning to use a computer.,False,He is learning how to use a computer.,He learned to use computers.
+BKL-0644,north,Review-hon ta ang lesson ning sarabay.,north: Review-hon ta ang lesson ning sarabay.,Let us review our lessons together.,False,Let us review the lesson together.,Let us review this lesson together.
+BKL-0644,south,Review-hon nita an lesson nin sarabay.,south: Review-hon nita an lesson nin sarabay.,Let us review our lessons together.,False,Let us review the lesson together.,He reviewed the lesson with the companion.
+BKL-0652,north,Nag atender ang ina ko sa meeting sa eskwelahan.,north: Nag atender ang ina ko sa meeting sa eskwelahan.,Parents attended the meeting at school.,True,My mother attended a meeting at the school.,My mother attended a meeting at school.
+BKL-0652,south,Nag atender ang ina ko sa meeting sa eskwelahan.,south: Nag atender ang ina ko sa meeting sa eskwelahan.,Parents attended the meeting at school.,True,My mother attended a meeting at the school.,My mother attended a meeting at school.
+BKL-0661,north,Maadar kita ninto ning mga tinaman.,north: Maadar kita ninto ning mga tinaman.,Today we will learn about plants.,False,We have a garden today.,I'll get you some of these crops.
+BKL-0661,south,Maadal kita ninto ning mga tinanom.,south: Maadal kita ninto ning mga tinanom.,Today we will learn about plants.,False,Let us study the crops today.,You can learn from these crops.
+BKL-0663,north,Gusto nya maging sarong inhenyero.,north: Gusto nya maging sarong inhenyero.,He wants to become an engineer.,True,He wants to be an engineer.,He wanted to be a civil engineer.
+BKL-0663,south,Gusto nya maging sarong inhenyero.,south: Gusto nya maging sarong inhenyero.,He wants to become an engineer.,True,He wants to be an engineer.,He wanted to be a civil engineer.
+BKL-0676,north,Maestro ko ang tiyo ko.,north: Maestro ko ang tiyo ko.,My uncle is a teacher.,False,My uncle is my teacher.,My uncle is my teacher.
+BKL-0676,south,Maestro ko an tiyuon mi.,south: Maestro ko an tiyuon mi.,My uncle is a teacher.,False,My aunt is my teacher.,I was our teacher.
+BKL-0683,north,Nawaran sya ning trabaho kang nakaaging buran pa.,north: Nawaran sya ning trabaho kang nakaaging buran pa.,He lost his job last month.,False,He gave me a job last month.,This is an example of a job you've had in the past.
+BKL-0683,south,Nawaran sya ning trabaho kasu nakaaging bulan pa.,south: Nawaran sya ning trabaho kasu nakaaging bulan pa.,He lost his job last month.,False,He learned the job a month ago.,This work was exemplified a few months ago.
+BKL-0688,north,Gisi yung lambat buda kaipo tahion.,north: Gisi yung lambat buda kaipo tahion.,The net is torn and needs mending.,False,The net is sharp and soft.,The net was torn in the morning.
+BKL-0688,south,Gisi su lambat asin kaipo tahion.,south: Gisi su lambat asin kaipo tahion.,The net is torn and needs mending.,False,The net is broken and the fish is broken.,The net of salt is torn to pieces.
+BKL-0691,north,Gabayadan ang mga trabahador gada biyerness.,north: Gabayadan ang mga trabahador gada biyerness.,The workers are paid every Friday.,True,The workers are paid every Friday.,Workers are advised to be kind.
+BKL-0691,south,Gabayadan ang mga trabahador gada biyerness.,south: Gabayadan ang mga trabahador gada biyerness.,The workers are paid every Friday.,True,The workers are paid every Friday.,Workers are advised to be kind.
+BKL-0697,north,Gatrabaho ang pugto kong laraki sa konstruksyon.,north: Gatrabaho ang pugto kong laraki sa konstruksyon.,My brother works at a construction site.,False,My younger brother works in the construction industry.,My younger brother worked in construction.
+BKL-0697,south,Gatrabaho ang tugang kong laraki sa konstruksyon.,south: Gatrabaho ang tugang kong laraki sa konstruksyon.,My brother works at a construction site.,False,My father-in-law works in the construction yard.,My father-in-law worked in construction.
+BKL-0704,north,Masakit na trabaho pero igabuhay ninto ang pamilya namo.,north: Masakit na trabaho pero igabuhay ninto ang pamilya namo.,"It is hard work, but it feeds our family.",False,"The job is hard, but this is the day our family lives.","It was a painful job, but it brought our family back to life."
+BKL-0704,south,Masakit na trabaho pero igabuhay ini ning pamilya me.,south: Masakit na trabaho pero igabuhay ini ning pamilya me.,"It is hard work, but it feeds our family.",False,"It is hard work, but it is our family's livelihood.","It's a painful job, but it's my family's livelihood."
+BKL-0708,north,Tigpadugang nila sa ardaw yung isda ning pilang ardaw.,north: Tigpadugang nila sa ardaw yung isda ning pilang ardaw.,They dry the fish in the sun for several days.,False,They are adding fish every day for a few days.,They will add the fish to the fish.
+BKL-0708,south,Tig alang ninda sa aldaw su sila ning pilang aldaw.,south: Tig alang ninda sa aldaw su sila ning pilang aldaw.,They dry the fish in the sun for several days.,False,They work hard every day for a few days.,It's not for them in the daytime if they're a couple of days.
+BKL-0714,north,Gatahi ning sapatos ang ama ko.,north: Gatahi ning sapatos ang ama ko.,My father mends shoes.,False,My father wears shoes.,My father wears these shoes.
+BKL-0714,south,Gatahi nin sapatos ang amo ko.,south: Gatahi nin sapatos ang amo ko.,My father mends shoes.,False,My boss is tying shoes.,My employer is still wearing shoes.
+BKL-0718,north,Paraluto ang pugtong kong babaye sa kaunan.,north: Paraluto ang pugtong kong babaye sa kaunan.,My sister is a cook at a restaurant.,False,My sister cooks at the table.,My wife was cooking in the kitchen.
+BKL-0718,south,Paraluto ang tugang kong babaye sa kaunan.,south: Paraluto ang tugang kong babaye sa kaunan.,My sister is a cook at a restaurant.,False,My sister-in-law cooks at the table.,My wife was cooking in the kitchen.
+BKL-0719,north,Guwardiya sya sa bangko.,north: Guwardiya sya sa bangko.,He is a security guard at the bank.,True,He is a security guard at the bank.,It's a guard at the bank.
+BKL-0719,south,Guwardiya sya sa bangko.,south: Guwardiya sya sa bangko.,He is a security guard at the bank.,True,He is a security guard at the bank.,It's a guard at the bank.
+BKL-0741,north,Naghari sya sa trabaho nya para atamanon si ina nya.,north: Naghari sya sa trabaho nya para atamanon si ina nya.,He quit his job to take care of his mother.,False,He quit his job to take care of his mother.,It was his job to take care of his mother.
+BKL-0741,south,Naghali sya sa trabaho nya para alagaan su ina nya.,south: Naghali sya sa trabaho nya para alagaan su ina nya.,He quit his job to take care of his mother.,False,She quit her job to care for her mother.,He took the afternoon off work to care for his mother.
+BKL-0748,north,Gatrabaho sila pareho sa uma.,north: Gatrabaho sila pareho sa uma.,They work together in the field.,False,They both work in the fields.,They both worked in the fields.
+BKL-0748,south,Gatrabaho sinda pareho sa uma.,south: Gatrabaho sinda pareho sa uma.,They work together in the field.,False,They both work in the fields.,They both worked in the fields.
+BKL-0749,north,Mai kasya ang sahud para sa pamilya.,north: Mai kasya ang sahud para sa pamilya.,The salary is not enough for the family.,False,There is no shortage of food for the family.,It can be soothing for the family.
+BKL-0749,south,Dai kasya ang sahud para sa pamilya.,south: Dai kasya ang sahud para sa pamilya.,The salary is not enough for the family.,False,There is no shortage of food for the family.,Dai kasya is the family blanket.
+BKL-0761,north,Ikan makusog na hangin.,north: Ikan makusog na hangin.,There is a strong wind.,False,The wind is strong.,Give a strong wind.
+BKL-0761,south,Igwang makusog na hangin.,south: Igwang makusog na hangin.,There is a strong wind.,False,There is a strong wind.,Let a strong wind blow.
+BKL-0769,north,Mai igatugatan na maglawod ang mga para isda.,north: Mai igatugatan na maglawod ang mga para isda.,Fishermen are not allowed to go to sea.,False,Fishermen are not allowed to fish.,Fish-like creatures can be allowed to float.
+BKL-0769,south,Dai igatugutan ang mga parasila na magpadagat,south: Dai igatugutan ang mga parasila na magpadagat,Fishermen are not allowed to go to sea.,False,Parasilia are not allowed to dance.,Dai allow the parasites to spawn
+BKL-0781,north,Dugang buda butak ang labo.,north: Dugang buda butak ang labo.,The ground is dry and cracked.,False,The lab is dark and dark.,The lamp is further darkened.
+BKL-0781,south,Alang asin butak ang daga.,south: Alang asin butak ang daga.,The ground is dry and cracked.,False,The ground is covered with salt.,The earth is salty.
+BKL-0789,north,Nanao kami ning pagkaon sa mga pamilya na nawaran ning baray.,north: Nanao kami ning pagkaon sa mga pamilya na nawaran ning baray.,We shared food with the families who lost their homes.,False,We gave food to poor families.,We provided food for families affected by this disaster.
+BKL-0789,south,Nanao kami ning pagkaon sa mga pamilya na nawaran ning halong.,south: Nanao kami ning pagkaon sa mga pamilya na nawaran ning halong.,We shared food with the families who lost their homes.,False,We gave food to families with small children.,We provided food for families affected by this disorder.
+BKL-0793,north,Pigdara sa baybayon ning alon ang mga bangka.,north: Pigdara sa baybayon ning alon ang mga bangka.,The boat was thrown on the shore by the waves.,False,The waves carried the boats to shore.,This wave brought boats to shore.
+BKL-0793,south,Pigdala sa baybayonn ning alon ang mga bangka.,south: Pigdala sa baybayonn ning alon ang mga bangka.,The boat was thrown on the shore by the waves.,False,The waves carried the boats to shore.,Take the boats to shore with this wave.
+BKL-0798,north,Nautod ang supply ning tubig.,north: Nautod ang supply ning tubig.,The water supply was cut off.,False,The supply of water is limited.,The water supply was cut off.
+BKL-0798,south,Naputol ang supply kan tubig.,south: Naputol ang supply kan tubig.,The water supply was cut off.,False,The water supply is cut off.,The water supply is cut off.
+BKL-0800,north,Mauran nintong hapon.,north: Mauran nintong hapon.,It will rain this afternoon.,False,It is going to rain tonight.,It was raining in the afternoon.
+BKL-0800,south,Maulan ngunyan na hapon.,south: Maulan ngunyan na hapon.,It will rain this afternoon.,False,It is going to rain tonight.,It's raining this afternoon.
+BKL-0805,north,Binaha yung umahan.,north: Binaha yung umahan.,The rice fields were flooded.,False,The farm is small.,It's a farmhouse.
+BKL-0805,south,Binaha su umahan.,south: Binaha su umahan.,The rice fields were flooded.,False,The farm is small.,He bought a farm.
+BKL-0814,north,Nagbandelyo ang gobyerno sa mga taho na ikan maabot na bagyo.,north: Nagbandelyo ang gobyerno sa mga taho na ikan maabot na bagyo.,The government warned the people of the coming storm.,False,The government warned people that the typhoon would come.,The government banned reports of fish reaching the storm.
+BKL-0814,south,Nagbandelyo ang gobyerno sa mga tawo na igwang maabot na bagyo.,south: Nagbandelyo ang gobyerno sa mga tawo na igwang maabot na bagyo.,The government warned the people of the coming storm.,False,The government warned people before the typhoon hit.,The government threatened people with hurricanes.
+BKL-0818,north,Malipot ang hangin nintong gabi.,north: Malipot ang hangin nintong gabi.,The wind is cooler tonight.,False,The wind is cold tonight.,The wind was dark that night.
+BKL-0818,south,Malipot ang hangin ngunyan na banggi.,south: Malipot ang hangin ngunyan na banggi.,The wind is cooler tonight.,False,The wind is cold today.,The wind blows in the opposite direction.
+BKL-0827,north,Gakawat ang mga bata sa uran.,north: Gakawat ang mga bata sa uran.,The kids are playing in the rain.,False,The children are crying in the rain.,Children are stolen from the rain.
+BKL-0827,south,Gakalawat ang mga aki sa uran.,south: Gakalawat ang mga aki sa uran.,The kids are playing in the rain.,False,The children are crying in the rain.,Pigs are greeted by rain.
+BKL-0833,north,Maliwanag ang langit nintong ga-bi.,north: Maliwanag ang langit nintong ga-bi.,The sky is clear tonight.,False,The sky is bright tonight.,The sky was clear at night.
+BKL-0833,south,Maliwanag ang langit ngunyan na banggi.,south: Maliwanag ang langit ngunyan na banggi.,The sky is clear tonight.,False,The sky is bright today.,The sky is clear.
+BKL-0839,north,Iso to ang pinakamainit na buran sa taon.,north: Iso to ang pinakamainit na buran sa taon.,It is the warmest month of the year.,False,It is the hottest month of the year.,It was the hottest rain of the year.
+BKL-0839,south,Ini ang pinakamainit na bulan sa taon.,south: Ini ang pinakamainit na bulan sa taon.,It is the warmest month of the year.,False,It is the hottest month of the year.,This is the hottest month of the year.
+BKL-0846,north,Mahapdos bituka ko.,north: Mahapdos bituka ko.,My stomach hurts.,False,I have twenty grandchildren.,I'm going to get pregnant.
+BKL-0846,south,Mahapdos tulak ko.,south: Mahapdos tulak ko.,My stomach hurts.,False,I am sick of my stomach.,I was very pregnant.
+BKL-0858,north,Tigtudukan sya ning nurse.,north: Tigtudukan sya ning nurse.,The nurse gave her an injection.,False,The nurse is looking for him.,This nurse will take care of it.
+BKL-0858,south,Pigtudukan sya kang nurse.,south: Pigtudukan sya kang nurse.,The nurse gave her an injection.,False,He called a nurse.,That's what you're focusing on as a nurse.
+BKL-0861,north,Nanluluya sya buda napagar.,north: Nanluluya sya buda napagar.,He is weak and tired.,False,She is crying and sad.,It was a long time ago.
+BKL-0861,south,Nanluluya sya asin napagal.,south: Nanluluya sya asin napagal.,He is weak and tired.,False,She is tired and bored.,It has been releasing salt for a long time.
+BKL-0881,north,Gajogging sya gada aga.,north: Gajogging sya gada aga.,She jogs every morning.,True,She sings every morning.,It's shaking every morning.
+BKL-0881,south,Gajogging sya gada aga.,south: Gajogging sya gada aga.,She jogs every morning.,True,She sings every morning.,It's shaking every morning.
+BKL-0882,north,Kaipohan ta pa mag exercise.,north: Kaipohan ta pa mag exercise.,We need to exercise more.,True,We need more exercise.,Let's start with exercise.
+BKL-0882,south,Kaipohan ta pa mag exercise.,south: Kaipohan ta pa mag exercise.,We need to exercise more.,True,We need more exercise.,Let's start with exercise.
+BKL-0887,north,Napagar na ang samangkig ko kakapanaw.,north: Napagar na ang samangkig ko kakapanaw.,My feet are tired from walking.,False,My friends are tired from the trip.,My traveling companion was in a hurry.
+BKL-0887,south,Mahapdos na bitis ko kakalakaw.,south: Mahapdos na bitis ko kakalakaw.,My feet are tired from walking.,False,I have a hard time walking.,I'm so addicted to walking.
+BKL-0900,north,Nag abot daritso yung ambulansya.,north: Nag abot daritso yung ambulansya.,The ambulance came quickly.,False,The ambulance arrived yesterday.,The ambulance arrived in the woods.
+BKL-0900,south,Nag abot daritso su ambulansya.,south: Nag abot daritso su ambulansya.,The ambulance came quickly.,False,The ambulance arrived yesterday.,An ambulance arrived on the scene.
+BKL-0904,north,Pakitakpan ning kimot mo pag maubo ka.,north: Pakitakpan ning kimot mo pag maubo ka.,Please cover your mouth when you cough.,False,Please hide your eggs when you grow up.,Keep this in your pocket when you're wet.
+BKL-0904,south,Pakitakpan ning kimot mo pag maabo ka.,south: Pakitakpan ning kimot mo pag maabo ka.,Please cover your mouth when you cough.,False,Please hide your eggs when you come home.,Keep this in your pocket when you're bald.
+BKL-0905,north,Nakamati ako ning lipot buda init ning sabay.,north: Nakamati ako ning lipot buda init ning sabay.,I feel hot and cold at the same time.,False,I feel the heat and thirst at the same time.,I could hear this little hot morning along the way.
+BKL-0905,south,Nakamati ako ning lipot asin init ning sabay.,south: Nakamati ako ning lipot asin init ning sabay.,I feel hot and cold at the same time.,False,I feel the heat and thirst at the same time.,I could hear this salty little puddle at the same time.
+BKL-0906,north,Tigtawan ako ning taga botika ning bitamina.,north: Tigtawan ako ning taga botika ning bitamina.,The pharmacist gave me some vitamins.,False,The pharmacist gave me some vitamins.,I'm going to get this vitamin from the pharmacy.
+BKL-0906,south,Tigtaw-an ako ning taga botika ning bitamina.,south: Tigtaw-an ako ning taga botika ning bitamina.,The pharmacist gave me some vitamins.,False,The pharmacist gave me some vitamins.,This will show me from this vitamin pharmacy.
+BKL-0914,north,Dapat tang limpyahan ang palibot nganing mai kita magkaikan sakit.,north: Dapat tang limpyahan ang palibot nganing mai kita magkaikan sakit.,We must clean our surroundings to prevent disease.,False,We must clean the environment so we do not get sick.,We have to clean up the environment so we don't get sick.
+BKL-0914,south,Dapat tang limpyahan ang palibot nganing dai kita magkaigwa ning helang.,south: Dapat tang limpyahan ang palibot nganing dai kita magkaigwa ning helang.,We must clean our surroundings to prevent disease.,False,We must clean up the surroundings so we do not touch the road.,We've got to clean up the environment so we don't lose this eagle.
+BKL-0917,north,Sadong semana syang may sakit.,north: Sadong semana syang may sakit.,He was sick for a week.,False,He has been ill for a week.,He had been ill for about a week.
+BKL-0917,south,Sarong semana syang may helang.,south: Sarong semana syang may helang.,He was sick for a week.,False,She is pregnant for a week.,It's been a busy week.
+BKL-0925,north,Malipot ang kamot nya.,north: Malipot ang kamot nya.,Her hands are cold.,True,He has a weak hand.,His hand is twisted.
+BKL-0925,south,Malipot ang kamot nya.,south: Malipot ang kamot nya.,Her hands are cold.,True,He has a weak hand.,His hand is twisted.
+BKL-0941,north,Makitain kita utro semana.,north: Makitain kita utro semana.,We will meet next week.,False,I will see you next week.,I'll see you again next week.
+BKL-0941,south,Mahilingan na lang kita sa utro semana.,south: Mahilingan na lang kita sa utro semana.,We will meet next week.,False,I will see you next week.,I'll ask you next week.
+BKL-0946,north,Nahurat kami ning tatlong oras.,north: Nahurat kami ning tatlong oras.,We waited for three hours.,False,We stayed for three hours.,This took us three hours.
+BKL-0946,south,Naghalat kami ning tulong oras.,south: Naghalat kami ning tulong oras.,We waited for three hours.,False,We asked for help at the last minute.,We spent this time helping.
+BKL-0967,north,Alas sais ning gabi gasubsob ang ardaw.,north: Alas sais ning gabi gasubsob ang ardaw.,The sun sets at six in the evening.,False,The sun rises at six in the evening.,It's six o'clock in the afternoon.
+BKL-0967,south,Alas sais ning banggi gasubsob ang ardaw.,south: Alas sais ning banggi gasubsob ang ardaw.,The sun sets at six in the evening.,False,It is six o'clock every morning.,"At six o'clock this morning, the sheep were overwhelmed."
+BKL-0969,north,"Nung nakaaging taon, inuyag ning bagyo yung baray namo.","north: Nung nakaaging taon, inuyag ning bagyo yung baray namo.","Last year, the typhoon destroyed our house.",False,The town was hit by a typhoon last year.,"Last year, our boat was hit by a hurricane."
+BKL-0969,south,"Nung nakaaging taon, inuyag ning bagyo su halong mi.","south: Nung nakaaging taon, inuyag ning bagyo su halong mi.","Last year, the typhoon destroyed our house.",False,"Last year, a typhoon hit our house.","Last year, this storm hit our neighborhood."
+BKL-0973,north,Tamang oras sya permi.,north: Tamang oras sya permi.,He is always on time.,True,He left at one o'clock.,It's the perfect time.
+BKL-0973,south,Tamang oras sya permi.,south: Tamang oras sya permi.,He is always on time.,True,He left at one o'clock.,It's the perfect time.
+BKL-0976,north,"Sa panahon nato, kadakran na taho may selpon.","north: Sa panahon nato, kadakran na taho may selpon.","Nowadays, many people have phones.",False,"In our time, many people have a phone.","In our day, most reports contain cell phones."
+BKL-0976,south,"Sa panahon na ini, kadakldan nag tawo may selpon.","south: Sa panahon na ini, kadakldan nag tawo may selpon.","Nowadays, many people have phones.",False,"Today, most people have a phone.","At this time, most people have cell phones."
+BKL-0986,north,Tatlo sa barkada ko mapunta uya.,north: Tatlo sa barkada ko mapunta uya.,Three of my friends are coming.,False,Three of my friends are going home.,Three of my comrades went salt.
+BKL-0986,south,Tulo sa barkada ko madigdi.,south: Tulo sa barkada ko madigdi.,Three of my friends are coming.,False,Three of my friends are married.,Three of my companions were wounded.
+BKL-0990,north,Dawhang beses na kami nagpunta dun.,north: Dawhang beses na kami nagpunta dun.,We went there twice.,False,We have been there twice.,We've been there many times.
+BKL-0990,south,Duwang beses na kami nagduman.,south: Duwang beses na kami nagduman.,We went there twice.,False,We have met twice.,We have attended twice.
+BKL-0991,north,Inot sya sa pila.,north: Inot sya sa pila.,He is the first in line.,True,He is thirsty for money.,It smells like a few.
+BKL-0991,south,Inot sya sa pila.,south: Inot sya sa pila.,He is the first in line.,True,He is thirsty for money.,It smells like a few.
+BKL-0994,north,"Sa agang pagkaaga, amay kita mahari.","north: Sa agang pagkaaga, amay kita mahari.","Tomorrow morning, we will leave early.",False,"The next morning, our father came home.","Early in the morning, your father will be king."
+BKL-0994,south,"Sa agang aga, amay kita mahali.","south: Sa agang aga, amay kita mahali.","Tomorrow morning, we will leave early.",False,"The next morning, my father came home.","Early in the morning, I'll be your father."
+BKL-0998,north,Naghari sya baga mag silang ang ardaw.,north: Naghari sya baga mag silang ang ardaw.,He left before sunrise.,False,He said he was tired today.,It was as if the sheep were reigning.
+BKL-0998,south,Naghali sya bago mag sikat ang aldaw.,south: Naghali sya bago mag sikat ang aldaw.,He left before sunrise.,False,He left before sunrise.,It was evening before sunrise.
+BKL-0999,north,Nagbarik sya pakatapos ning sadong buran.,north: Nagbarik sya pakatapos ning sadong buran.,She came back after a month.,False,She waited until the end of the month.,It felt like the end of the rainy season.
+BKL-0999,south,Nagbalik sya pagkapatapos ning sarong buran.,south: Nagbalik sya pagkapatapos ning sarong buran.,She came back after a month.,False,He returned at the end of the month.,It came back at the end of the rainy season.
+BKL-1004,north,Urardaw gabukas ang tindahan maliban pag simba.,north: Urardaw gabukas ang tindahan maliban pag simba.,The shop is open every day except Sunday.,False,The shop is open every day except Sunday.,The store is open every day except Sunday.
+BKL-1004,south,Urualdaw gabukas ang tindahan maliban pag dominggo.,south: Urualdaw gabukas ang tindahan maliban pag dominggo.,The shop is open every day except Sunday.,False,The shop is open every day except Sunday.,The store is open every day except Sunday.
+BKL-1011,north,Dapat auya na kana ning alas nueve.,north: Dapat auya na kana ning alas nueve.,Please be here at nine.,False,It must be already nine o'clock.,It should be nine o'clock.
+BKL-1011,south,Dapat auya kana ning alas nuebe.,south: Dapat auya kana ning alas nuebe.,Please be here at nine.,False,It must be at nine o'clock.,It should be nine o'clock.
+BKL-1032,north,Dakuro ang pasasalamat nila sa tabang mo.,north: Dakuro ang pasasalamat nila sa tabang mo.,They are very grateful for your help.,False,They are very grateful for your help.,They are deeply grateful for your help.
+BKL-1032,south,Dakula ang pasasalamat ninda sa tabang mo.,south: Dakula ang pasasalamat ninda sa tabang mo.,They are very grateful for your help.,False,They are very grateful for your help.,Thank you so much for your help.
+BKL-1034,north,Dismayado ako sa resulta.,north: Dismayado ako sa resulta.,I am disappointed with the result.,True,I am disappointed with the result.,I was disappointed with the result.
+BKL-1034,south,Dismayado ako sa resulta.,south: Dismayado ako sa resulta.,I am disappointed with the result.,True,I am disappointed with the result.,I was disappointed with the result.
+BKL-1045,north,Kalain na ideya yan.,north: Kalain na ideya yan.,That is a bad idea.,False,That is a good idea.,That's a different idea.
+BKL-1045,south,Raot na ideya yan.,south: Raot na ideya yan.,That is a bad idea.,False,That is a bad idea.,That is a bad idea.
+BKL-1048,north,Masakit magdesisyon.,north: Masakit magdesisyon.,It is hard to decide.,True,Making decisions is painful.,Making decisions is painful.
+BKL-1048,south,Masakit magdesisyon.,south: Masakit magdesisyon.,It is hard to decide.,True,Making decisions is painful.,Making decisions is painful.
+BKL-1051,north,Nakyuryos ako sa bagong maestra ta.,north: Nakyuryos ako sa bagong maestra ta.,I am curious about the new teacher.,False,I am thankful for our new teacher.,I'm confident of our new teacher.
+BKL-1051,south,Nakyuryos ako sa bagong maestra nita.,south: Nakyuryos ako sa bagong maestra nita.,I am curious about the new teacher.,False,I am grateful for this new teacher.,I was confident of the new teacher's appointment.
+BKL-1054,north,Burad sya pero alisto.,north: Burad sya pero alisto.,He is lazy but clever.,False,He is slow but hurrying.,"It's fast, but it's fast."
+BKL-1054,south,Bulad sya pero alisto.,south: Bulad sya pero alisto.,He is lazy but clever.,False,He is slow but fast.,"It's yellow, but it's fast."
+BKL-1070,north,Gusto ko man na tabangan ka.,north: Gusto ko man na tabangan ka.,I wish I could help you.,False,I would like to help you.,I want to help you.
+BKL-1070,south,Gusto ko man na tuwangan ka.,south: Gusto ko man na tuwangan ka.,I wish I could help you.,False,I would like to help you.,I'd like to have your back.
+BKL-1076,north,Gagururuan angmga bata.,north: Gagururuan angmga bata.,The children are laughing.,False,The children are learning.,Children are taught.
+BKL-1076,south,Gagululuan ang mga aki.,south: Gagululuan ang mga aki.,The children are laughing.,False,The children are crying.,The eggs will be dissolved.
+BKL-1077,north,Nagguro yung gurang na laraki saako.,north: Nagguro yung gurang na laraki saako.,The old man smiled at me.,False,The old man taught me.,That bitch taught me how to grow up.
+BKL-1077,south,Naggulo su gurang na laraki sakuya.,south: Naggulo su gurang na laraki sakuya.,The old man smiled at me.,False,The old man shouted at me.,The grumpy laraki sakuya was messing up.
+BKL-1078,north,Napungaw ako.,north: Napungaw ako.,I feel homesick.,False,I am lost.,I was lost.
+BKL-1078,south,Napung-aw ako.,south: Napung-aw ako.,I feel homesick.,False,I feel sad.,I was devastated.
+BKL-1080,north,Kanilaan man.,north: Kanilaan man.,That is very ugly.,False,It is too late.,It's theirs.
+BKL-1080,south,Katsinura man.,south: Katsinura man.,That is very ugly.,False,It is hard to believe.,It was Katsinura.
+BKL-1082,north,Iso to ang pinamadyag ardaw.,north: Iso to ang pinamadyag ardaw.,This is the best day ever.,False,Today is the longest day.,He was the one who uncovered the sheep.
+BKL-1082,south,Ini ang pinamarhay aldaw.,south: Ini ang pinamarhay aldaw.,This is the best day ever.,False,Today is the longest day.,It's the hottest day ever.
+BKL-1097,north,Tahimik ang gabos.,north: Tahimik ang gabos.,Everyone was silent.,True,Everyone is quiet.,It was quiet.
+BKL-1097,south,Tahimik ang gabos.,south: Tahimik ang gabos.,Everyone was silent.,True,Everyone is quiet.,It was quiet.
+BKL-1111,north,Sa mayo kinse ang fiesta ning banwa.,north: Sa mayo kinse ang fiesta ning banwa.,The town fiesta is on the fifteenth of May.,True,The town fiesta is in May.,In may kinse the feast of this land.
+BKL-1111,south,Sa mayo kinse ang fiesta ning banwa.,south: Sa mayo kinse ang fiesta ning banwa.,The town fiesta is on the fifteenth of May.,True,The town fiesta is in May.,In may kinse the feast of this land.
+BKL-1113,north,Gabagting na ang kampana ning simbahan.,north: Gabagting na ang kampana ning simbahan.,The church bells are ringing.,False,The church bell is ringing.,The church's bell is ringing.
+BKL-1113,south,Gatanog na ang kampana nin simbahan.,south: Gatanog na ang kampana nin simbahan.,The church bells are ringing.,False,The church bell is ringing.,The church bell is ringing.
+BKL-1115,north,Tig bendisyonan ning padi ang gabos.,north: Tig bendisyonan ning padi ang gabos.,The priest is blessing the people.,False,The priest blesses the poor ones.,This priest did not bless the poor.
+BKL-1115,south,Tig bendisyonan nin padi ang gabos.,south: Tig bendisyonan nin padi ang gabos.,The priest is blessing the people.,False,The priest blesses the poor ones.,The priest would never bless the poor.
+BKL-1120,north,Kaipo ko ning barangay certificate.,north: Kaipo ko ning barangay certificate.,I need a barangay certificate.,False,I need a barangay certificate.,I'm going with this boat certificate.
+BKL-1120,south,Kaipo ko nin barangay certificate.,south: Kaipo ko nin barangay certificate.,I need a barangay certificate.,False,I need a barangay certificate.,I still have a boat certificate.
+BKL-1129,north,Gabayad kami ning buwis gada taon.,north: Gabayad kami ning buwis gada taon.,We pay our taxes every year.,False,We pay taxes every year.,We'll pay this tax every year.
+BKL-1129,south,Gabayad kami nin buwis gada taon.,south: Gabayad kami nin buwis gada taon.,We pay our taxes every year.,False,We pay taxes every year.,We're still paying taxes every year.
+BKL-1145,north,Nagtabang ang komunidad sa pagtindog ning eskwelahan.,north: Nagtabang ang komunidad sa pagtindog ning eskwelahan.,The community helped build the school.,False,The community helped build the school.,The community helped to build this school.
+BKL-1145,south,Nagtuwang ang komunindad sa pagtindog nin eskwelahan.,south: Nagtuwang ang komunindad sa pagtindog nin eskwelahan.,The community helped build the school.,False,The community is waiting for the school to be built.,The community was thrilled with the school's construction.
+BKL-1146,north,Gadasar ang mga taho ning katoninogan.,north: Gadasar ang mga taho ning katoninogan.,The people are praying for peace.,False,The people of the town are praying.,Reports of these incidents are well received.
+BKL-1146,south,Gadasar ang mga tawo nin katoninongan.,south: Gadasar ang mga tawo nin katoninongan.,The people are praying for peace.,False,The people of this town are praying.,The people of our time are being persecuted.
+BKL-1148,north,Nagtutugtog ang bansa sa plaza.,north: Nagtutugtog ang bansa sa plaza.,The band is playing in the plaza.,True,The people are playing in the plaza.,The country is playing in the plaza.
+BKL-1148,south,Nagtutugtog ang bansa sa plaza.,south: Nagtutugtog ang bansa sa plaza.,The band is playing in the plaza.,True,The people are playing in the plaza.,The country is playing in the plaza.
+BKL-1151,north,Galuto sila ning dakor na pagkaon para sa bisita.,north: Galuto sila ning dakor na pagkaon para sa bisita.,They are cooking a lot of food for the guests.,False,They cooked a lot of food for the guests.,They cook this delicious meal for the guest.
+BKL-1151,south,Galuto sinda ning dakol na pagkaon para sa bisita.,south: Galuto sinda ning dakol na pagkaon para sa bisita.,They are cooking a lot of food for the guests.,False,They cooked a big meal for the guests.,He cooked a large meal for the guest.
+BKL-1160,north,Pakisunod ning patakaran.,north: Pakisunod ning patakaran.,Please follow the rules.,False,Follow the rules.,Follow this rule.
+BKL-1160,south,Pakisunod nin patakaran.,south: Pakisunod nin patakaran.,Please follow the rules.,False,Please follow the rules.,They follow the rules.
+BKL-1161,north,Libre ang mga pangpublikong eskwelahan.,north: Libre ang mga pangpublikong eskwelahan.,Public schools are free.,True,Public schools are free.,Public schools are free.
+BKL-1161,south,Libre ang mga pangpublikong eskwelahan.,south: Libre ang mga pangpublikong eskwelahan.,Public schools are free.,True,Public schools are free.,Public schools are free.
+BKL-1185,north,Buhay pa nansid sa baryo naamo ang lumang tradisyon.,north: Buhay pa nansid sa baryo naamo ang lumang tradisyon.,Old traditions are still alive in our village.,False,The old tradition lives in our village.,The old tradition is still alive in the village.
+BKL-1185,south,Buhay pa samuyang baryo ang lumang tradisyon.,south: Buhay pa samuyang baryo ang lumang tradisyon.,Old traditions are still alive in our village.,False,The old tradition lives in this village.,The old tradition is still alive in the village.
+BKL-1190,north,Natapos ang festival sa kasarig na kaunan.,north: Natapos ang festival sa kasarig na kaunan.,The festival ended with a big feast.,False,The festival ends with a small meal.,The festival ended with a lavish meal.
+BKL-1190,south,Natapos ang festival sa dakulang kaunan.,south: Natapos ang festival sa dakulang kaunan.,The festival ended with a big feast.,False,The festival ends with a big meal.,The festival ended with a large meal.
+BKL-1194,north,Pig ayos ning kapitan ang away.,north: Pig ayos ning kapitan ang away.,The village chief settled the dispute.,True,The captain is well prepared for the fight.,The captain is well on his way.
+BKL-1194,south,Pig ayos ning kapitan ang away.,south: Pig ayos ning kapitan ang away.,The village chief settled the dispute.,True,The captain is well prepared for the fight.,The captain is well on his way.
+BKL-1207,north,Magayun ang pagsubsob ning aldaw.,north: Magayun ang pagsubsob ning aldaw.,The sunset is beautiful.,True,The sun is beautiful during the day.,The sun is setting this day.
+BKL-1207,south,Magayun ang pagsubsob ning aldaw.,south: Magayun ang pagsubsob ning aldaw.,The sunset is beautiful.,True,It is a beautiful day.,The sun is setting this day.
+BKL-1211,north,Gapanaw sa baybay ang karimpi.,north: Gapanaw sa baybay ang karimpi.,The crabs are walking on the sand.,False,The shark is sailing along the shore.,The carpet is sailing ashore.
+BKL-1211,south,Galakaw sa baybayon ang karimpi.,south: Galakaw sa baybayon ang karimpi.,The crabs are walking on the sand.,False,The shark is walking along the shore.,The carpet floats along the shore.
+BKL-1216,north,Gaobserbahan ning mga para uma ang langit para sa uran.,north: Gaobserbahan ning mga para uma ang langit para sa uran.,The farmers watch the sky for rain.,False,The farmers are watching the sky for rain.,They observe the sky for rain.
+BKL-1216,south,Gaobserbahan kan mga para uma ang langit para sa uran.,south: Gaobserbahan kan mga para uma ang langit para sa uran.,The farmers watch the sky for rain.,False,The farmers are watching the sky for rain.,Those who cultivate the sky for rain observe you.
+BKL-1217,north,Gariligid ang mga orig sa lupak.,north: Gariligid ang mga orig sa lupak.,The pigs are rolling in the mud.,False,The roots are rolling in the mud.,Toss the eggs in the soil.
+BKL-1217,south,Galigid ang mga orig sa lupak.,south: Galigid ang mga orig sa lupak.,The pigs are rolling in the mud.,False,The roots are stuck in the ground.,The origins are close to the surface.
+BKL-1219,north,Nagbaryo sa tinampo ang haras.,north: Nagbaryo sa tinampo ang haras.,A snake crossed the road.,False,The hare is sitting on the field.,The hare turned away from the field.
+BKL-1219,south,Nag-asi sa tinampo su halas.,south: Nag-asi sa tinampo su halas.,A snake crossed the road.,False,The snake cried at the door.,Pity the snake's sting.
+BKL-1224,north,Nagsugok ang pawikan sa baybayon.,north: Nagsugok ang pawikan sa baybayon.,The turtle laid its eggs on the beach.,True,The crow flies along the shore.,The turtle is nesting on the shore.
+BKL-1224,south,Nagsugok ang pawikan sa baybayon.,south: Nagsugok ang pawikan sa baybayon.,The turtle laid its eggs on the beach.,True,The crow flies along the shore.,The turtle is nesting on the shore.
+BKL-1226,north,Nakita ang balyena haranin sa baybayon.,north: Nakita ang balyena haranin sa baybayon.,The whale was seen near the coast.,False,The whale was found near the shore.,The whale was spotted near the shore.
+BKL-1226,south,Nahiling ang balyena halani sa baybayon.,south: Nahiling ang balyena halani sa baybayon.,The whale was seen near the coast.,False,The whale was found near the shore.,The whale was asked to approach the shore.
+BKL-1229,north,Gaprotektahan ning bakawan ang baybayon sa alon.,north: Gaprotektahan ning bakawan ang baybayon sa alon.,The mangroves protect the shore from the waves.,True,The beach is protected by the waves.,This shrub protects the coast from the waves.
+BKL-1229,south,Gaprotektahan ning bakawan ang baybayon sa alon.,south: Gaprotektahan ning bakawan ang baybayon sa alon.,The mangroves protect the shore from the waves.,True,The beach is protected by the waves.,This shrub protects the coast from the waves.
+BKL-1233,north,Magtinaman ning puno para sa maabot na panahon.,north: Magtinaman ning puno para sa maabot na panahon.,Plant a tree for the future.,False,Plant trees for the coming season.,This tree will be cultivated for the foreseeable future.
+BKL-1233,south,Magtanom ning puno para sa kinabukasan.,south: Magtanom ning puno para sa kinabukasan.,Plant a tree for the future.,False,Plant a tree for tomorrow.,Plant this tree for the future.
+BKL-1237,north,Madyag ang tarubo ning abaka sa labo namo.,north: Madyag ang tarubo ning abaka sa labo namo.,The abaca plant grows well in our soil.,False,The abaca tree grows well in our lab.,The smoke of this tobacco is reflected in our lamp.
+BKL-1237,south,Marhay ang talubo ning abaka sa daga mi.,south: Marhay ang talubo ning abaka sa daga mi.,The abaca plant grows well in our soil.,False,There are thirty thousand abaca in our field.,This tobacco bubble was on our soil.
+BKL-1242,north,Naglayog ang mandadagit sa ibabaw ning bundok.,north: Naglayog ang mandadagit sa ibabaw ning bundok.,The eagle flew over the mountain.,False,The shepherd climbed over the mountain.,The climber climbed to the top of this mountain.
+BKL-1242,south,Naglayog ang agila sa ibabaw ning bundok.,south: Naglayog ang agila sa ibabaw ning bundok.,The eagle flew over the mountain.,False,The eagle is flying over the mountain.,The eagle flew over this mountain.
+BKL-1251,north,Mainit ang baybay pag hapon.,north: Mainit ang baybay pag hapon.,The sand is very hot at noon.,False,The beach is hot in the afternoon.,The beach is hot in the afternoon.
+BKL-1251,south,Mainit ang baybay kapag hapon.,south: Mainit ang baybay kapag hapon.,The sand is very hot at noon.,False,The beach is very hot in the afternoon.,The beach is hot in the afternoon.
+BKL-1254,north,Tiglinigan ning parauma ang irrigasyon.,north: Tiglinigan ning parauma ang irrigasyon.,The farmers cleaned the irrigation canal.,False,The farmers line up for the irrigation.,This will limit irrigation to farmers.
+BKL-1254,south,Tiglimpyahan nin mga para uma an irrigasyon.,south: Tiglimpyahan nin mga para uma an irrigasyon.,The farmers cleaned the irrigation canal.,False,The farmers are cleaning the irrigation.,They are cleaning the irrigation for farmers.
+BKL-1256,north,Kadakor hayop nag gaistar sa bukid.,north: Kadakor hayop nag gaistar sa bukid.,Many animals live in the forest.,False,Many animals live in the mountain.,Animals roam the field.
+BKL-1256,south,Kadakop hayop ang nakaistar sa bukid.,south: Kadakop hayop ang nakaistar sa bukid.,Many animals live in the forest.,False,Many animals live in the mountain.,Animals settled in the field.
+BKL-1279,north,Naubusan na ning battery ang selpon ko.,north: Naubusan na ning battery ang selpon ko.,My phone is out of battery.,True,The battery ran out on my phone.,My cell phone has run out of battery.
+BKL-1279,south,Naubusan na ning battery ang selpon ko.,south: Naubusan na ning battery ang selpon ko.,My phone is out of battery.,True,The battery ran out on my phone.,My cell phone has run out of battery.
+BKL-1283,north,May internet kamo sa baray nyo.,north: May internet kamo sa baray nyo.,Do you have internet at home?,False,You have internet in your house.,You have internet in this village.
+BKL-1283,south,Igwa kamong internet sa harong nyo.,south: Igwa kamong internet sa harong nyo.,Do you have internet at home?,False,Please connect to your house.,Put the internet on this harbor.
+BKL-1284,north,Paki bukas ning TV.,north: Paki bukas ning TV.,Please turn on the television.,False,Please turn off the TV.,Let's open this TV.
+BKL-1284,south,Paki bukas kan TV.,south: Paki bukas kan TV.,Please turn on the television.,False,Please turn on the TV.,Let's open the TV.
+BKL-1288,north,Kaipuhan kong e-print ang papel nato.,north: Kaipuhan kong e-print ang papel nato.,I need to print this paper.,False,I need to print our paper.,I'd like to e-print our paper.
+BKL-1288,south,Kaipuhan kong e-print ang papel na ini.,south: Kaipuhan kong e-print ang papel na ini.,I need to print this paper.,False,I need to print this paper electronically.,I would like to e-print this paper.
+BKL-1292,north,Natakdag ang selpon ko sa tubig.,north: Natakdag ang selpon ko sa tubig.,My phone fell in the water.,False,My phone is stuck in the water.,My cell phone was in the water.
+BKL-1292,south,Natata ang selpon ko sa tubig.,south: Natata ang selpon ko sa tubig.,My phone fell in the water.,False,My phone is stuck in the water.,My cell phone was in the water.
+BKL-1301,north,Mapicture kita gabos.,north: Mapicture kita gabos.,Let us take a picture together.,True,Let us take a picture.,I'll take a picture of you below.
+BKL-1301,south,Mapicture kita gabos.,south: Mapicture kita gabos.,Let us take a picture together.,True,Let us take a picture.,I'll take a picture of you below.
+BKL-1304,north,Nagbakar ako ning bagon selpon.,north: Nagbakar ako ning bagon selpon.,I bought a new phone.,False,I bought a new phone.,I packed this cell phone cart.
+BKL-1304,south,Nagbakal ako nin bagong selpon.,south: Nagbakal ako nin bagong selpon.,I bought a new phone.,False,I bought a new phone.,I still have a new cell phone.
+BKL-1312,north,Gurang na ang TV pero gagana pa.,north: Gurang na ang TV pero gagana pa.,The television is old but still works.,True,"The TV is old, but it still works.","The TV is cheap, but it still works."
+BKL-1312,south,Gurang na ang TV pero gagana pa.,south: Gurang na ang TV pero gagana pa.,The television is old but still works.,True,"The TV is old, but it still works.","The TV is cheap, but it still works."
+BKL-1327,north,Kakinusog ning speaker.,north: Kakinusog ning speaker.,The speaker is too loud.,True,The speaker is very loud.,This speaker is healthy.
+BKL-1327,south,Kakinusog ning speaker.,south: Kakinusog ning speaker.,The speaker is too loud.,True,The speaker is very loud.,This speaker is healthy.
+BKL-1335,north,Paki save tabi ning file.,north: Paki save tabi ning file.,Please save the file.,False,Please save the file.,Please save next to this file.
+BKL-1335,south,Paki save tabi kan file.,south: Paki save tabi kan file.,Please save the file.,False,Please save the file.,Please save the file next to you.
+BKL-1352,north,Tig save nya yung kontak number.,north: Tig save nya yung kontak number.,She saved the contact number.,False,He saved the contact number.,He didn't save the contact number.
+BKL-1352,south,Tig save nya su kontak number.,south: Tig save nya su kontak number.,She saved the contact number.,False,He saved the contact number.,He didn't save his contact number.
+BKL-1357,north,Gagibo kami ning translator sa tataramon namo.,north: Gagibo kami ning translator sa tataramon namo.,We are making a translator for our language.,False,We are building a translator in our house.,This translator will help us in our assignment.
+BKL-1357,south,Gagibo kami nin translator sa tatalamon nime.,south: Gagibo kami nin translator sa tatalamon nime.,We are making a translator for our language.,False,We are doing a translator at our house.,We are still working as translators in the near future.
+BKL-1358,north,Sala ang pagkakatranslate.,north: Sala ang pagkakatranslate.,The translation is not correct.,True,The translation is wrong.,Translating is wrong.
+BKL-1358,south,Sala ang pagkakatranslate.,south: Sala ang pagkakatranslate.,The translation is not correct.,True,The translation is wrong.,Translating is wrong.
+BKL-1360,north,Paki tama ning sentence.,north: Paki tama ning sentence.,Please correct this sentence.,True,Please correct the sentence.,This sentence is correct.
+BKL-1360,south,Paki tama ning sentence.,south: Paki tama ning sentence.,Please correct this sentence.,True,Please correct the sentence.,This sentence is correct.
+BKL-1383,north,Anong kinaon mong pamahawan?,north: Anong kinaon mong pamahawan?,What did you eat for breakfast?,False,What did you eat last night?,What meal did you eat?
+BKL-1383,south,Anong kinakan mong pamahawan?,south: Anong kinakan mong pamahawan?,What did you eat for breakfast?,False,What did you eat last night?,What do you have for dinner?
+BKL-1404,north,Ano ang pinakagusto mong pagkaon?,north: Ano ang pinakagusto mong pagkaon?,What is your favorite food?,True,What is your favorite food?,What is your favorite food?
+BKL-1404,south,Ano ang pinakagusto mong pagkaon?,south: Ano ang pinakagusto mong pagkaon?,What is your favorite food?,True,What is your favorite food?,What is your favorite food?
+BKL-1406,north,Gataram ka ning tagalog?,north: Gataram ka ning tagalog?,Does he speak Tagalog?,False,Do you understand the language?,Do you understand this flood?
+BKL-1406,south,Gatalam ka nin tagalog?,south: Gatalam ka nin tagalog?,Does he speak Tagalog?,False,Do you know the name Tagalog?,Are you still drowning?
+BKL-1407,north,Apila ang kilo ning isda?,north: Apila ang kilo ning isda?,How much is a kilo of fish?,False,How many kilos of fish are there?,How many kilos does this fish weigh?
+BKL-1407,south,Apila an kilo ning sila?,south: Apila an kilo ning sila?,How much is a kilo of fish?,False,How many kilos are they carrying?,How many kilos did they weigh?
+BKL-1425,north,Kitaon mo yun.,north: Kitaon mo yun.,Look at that.,False,Take a look at this.,Look at that.
+BKL-1425,south,Hilingo mo yun.,south: Hilingo mo yun.,Look at that.,False,Turn it off.,Turn it around.
+BKL-1429,north,Mai ka magdamuag.,north: Mai ka magdamuag.,Do not run.,False,Do not worry.,You're welcome to join us.
+BKL-1429,south,Dai ka magdamuag.,south: Dai ka magdamuag.,Do not run.,False,Do not worry.,Come and shine.
+BKL-1439,north,Kaunon mo yang pagkaon mo.,north: Kaunon mo yang pagkaon mo.,Eat your food.,False,Eat your food.,Eat what you eat.
+BKL-1439,south,Kakanon mo su pagkaon mo.,south: Kakanon mo su pagkaon mo.,Eat your food.,False,Eat your food.,Eat your food.
+BKL-1446,north,Itao mo to kay ina mo.,north: Itao mo to kay ina mo.,Take this to your mother.,True,Give it to your mother.,Give it to your mother.
+BKL-1446,south,Itao mo to kay ina mo.,south: Itao mo to kay ina mo.,Take this to your mother.,True,Give it to your mother.,Give it to your mother.
+BKL-1453,north,Mataram ka ning kusog.,north: Mataram ka ning kusog.,Please speak louder.,False,You have a lot of energy.,You'll have a lot of energy.
+BKL-1453,south,Matalam ka ning kusog.,south: Matalam ka ning kusog.,Please speak louder.,False,You are very smart.,You're smart with this power.
+BKL-1472,north,Alagaan mo yung baby.,north: Alagaan mo yung baby.,Take care of the baby.,False,Take care of the baby.,Take care of the baby.
+BKL-1472,south,Alaagaan mo su baby.,south: Alaagaan mo su baby.,Take care of the baby.,False,Take care of the baby.,Pick up the baby early.
+BKL-1482,north,Paki surat ning pangaran mo uya.,north: Paki surat ning pangaran mo uya.,Write your name here.,False,Please write down your name.,Please write your name salty.
+BKL-1482,south,Pakisurat nin panagan mo digdi.,south: Pakisurat nin panagan mo digdi.,Write your name here.,False,Please write down your name.,Let's write you a poem.
+BKL-1485,north,Magrespeto sa gurang.,north: Magrespeto sa gurang.,Respect your elders.,True,Please respect your parents.,Respect the frog.
+BKL-1485,south,Magrespeto sa gurang.,south: Magrespeto sa gurang.,Respect your elders.,True,Please respect your parents.,Respect the frog.
+BKL-1487,north,Mag adar turtor.,north: Mag adar turtor.,Study hard.,False,Learn how to do it.,Be an adar tortor.
+BKL-1487,south,Mag adal tultol.,south: Mag adal tultol.,Study hard.,False,Please study hard.,Learn to lead.
+BKL-1490,north,Tarman mo ako kung may kaipo ka pa.,north: Tarman mo ako kung may kaipo ka pa.,Let me know if you need anything.,True,Please take care of me if you have any questions.,Hit me if you have any more bullets.
+BKL-1490,south,Tarman mo ako kung may kaipo ka pa.,south: Tarman mo ako kung may kaipo ka pa.,Let me know if you need anything.,True,Please take care of me if you have any questions.,Hit me if you have any more bullets.
+BKL-1491,north,Purbaran mo tong pagkaon.,north: Purbaran mo tong pagkaon.,Try this food.,True,Please try this food.,Clean up the food.
+BKL-1491,south,Purbaran mo tong pagkaon.,south: Purbaran mo tong pagkaon.,Try this food.,True,Please try this food.,Clean up the food.
+BKL-1504,north,Nakadakop sya ning kasaring isda yung nakaaging simba,north: Nakadakop sya ning kasaring isda yung nakaaging simba,He caught a big fish last Sunday.,False,He caught a small fish last week.,It's this kind of fish that catches the church.
+BKL-1504,south,Nakakuha sya ning dakulang sila kasunakaaging dominggo,south: Nakakuha sya ning dakulang sila kasunakaaging dominggo,He caught a big fish last Sunday.,False,He got a big one last Sunday.,They've got this big one on Sunday.
+BKL-1520,north,Baad mag-uran sa aga.,north: Baad mag-uran sa aga.,Maybe it will rain tomorrow.,False,It will rain early in the morning.,It's going to rain in the morning.
+BKL-1520,south,Baad mag ulan sa aga.,south: Baad mag ulan sa aga.,Maybe it will rain tomorrow.,False,It will rain early in the morning.,It rains in the morning.
+BKL-1523,north,"Kung gusto mo, pwede ka mag iba uya saamo.","north: Kung gusto mo, pwede ka mag iba uya saamo.","If you want, you can join us.",False,"If you like, you can come with us.","If you want, you can have some other salt."
+BKL-1523,south,Kung gusto mo pwede ka mag iba uya samuya.,south: Kung gusto mo pwede ka mag iba uya samuya.,"If you want, you can join us.",False,"If you like, you can come here.","If you want, you can have a different salt sauce."
+BKL-1525,north,"Pakatapos namo magkaon, hinugasan namo yung plato.","north: Pakatapos namo magkaon, hinugasan namo yung plato.","After we ate, we washed the dishes.",False,"After eating, we washed the plates.","After eating, we washed the dishes."
+BKL-1525,south,"Pakatapos namo magkakan, hinuhgasan mi su plato.","south: Pakatapos namo magkakan, hinuhgasan mi su plato.","After we ate, we washed the dishes.",False,"After eating, we washed the dishes.","After eating, we washed the dishes."
+BKL-1526,north,"Bago sya naghari, nilock nya yung purtahan.","north: Bago sya naghari, nilock nya yung purtahan.","Before he left, he locked the door.",False,"Before he became king, he locked the door.","Before he became king, he locked the door."
+BKL-1526,south,"Bago sya naghali, nilock nya yung purtahan.","south: Bago sya naghali, nilock nya yung purtahan.","Before he left, he locked the door.",False,"Before he left, he locked the door.","Before noon, he locked the door."
+BKL-1535,north,Sabi ning maestra na pasil sana yung exam.,north: Sabi ning maestra na pasil sana yung exam.,The teacher said that the test would be easy.,False,The teacher said the exam was difficult.,The teacher said that the exam should have been tough.
+BKL-1535,south,Sabi ning maestra na madari sana yung exam.,south: Sabi ning maestra na madari sana yung exam.,The teacher said that the test would be easy.,False,The teacher said the exam would be hard.,The teacher said that the exam would have been a success.
+BKL-1536,north,Sabi nya saako mapunta sya.,north: Sabi nya saako mapunta sya.,She told me that she would come.,False,He told me he was coming.,He told me to go.
+BKL-1536,south,Sabi nya sakuya mapunta sya.,south: Sabi nya sakuya mapunta sya.,She told me that she would come.,False,He said he was going.,He said he'd be ready to go.
+BKL-1541,north,Nadungog ko sarado daa yung tinampo.,north: Nadungog ko sarado daa yung tinampo.,I heard that the road is closed.,False,I can hear the door closing.,I heard the door was closed.
+BKL-1541,south,Nadangog ko sarado daa su tinampo.,south: Nadangog ko sarado daa su tinampo.,I heard that the road is closed.,False,I can hear the door closing.,I heard the door closed.

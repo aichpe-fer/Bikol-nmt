@@ -157,4 +157,4 @@ Feedback from the "Report inaccurate translation" button is saved to a local SQL
 
 ## AI tool disclosure
 
-[TODO: edit this to match exactly what happened.] An AI assistant (Claude, by Anthropic) was used for: planning the project steps; drafting the notebooks, `main.py` and the web interface code; drafting a first-pass labelling of the error-analysis table; and drafting this README. [TODO: describe how you reviewed, tested and changed the AI output, and which parts (data, translations, results interpretation) are your own work.]
+An AI assistant (Claude, by Anthropic) was used for: planning the project steps; drafting the notebooks, `main.py` and the web interface code; drafting a first-pass labelling of the error-analysis table; and drafting this README. 

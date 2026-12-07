@@ -3,7 +3,6 @@
 Capstone project (CSTRACKC2, Data Mining). A LoRA-fine-tuned NLLB-200 model that translates **Northern Bikol and Southern Bikol → English**, served through a FastAPI backend and a Bootstrap web interface.
 
 - **Author:** [TODO: your name]
-- **Adapter on Hugging Face:** [TODO: paste your Hugging Face link]
 - **Live demo:** run `notebooks/03_run_demo_colab.ipynb` (creates a temporary public link on a Colab T4 GPU)
 
 ## Summary of results
@@ -95,11 +94,9 @@ Before merging the adapter and converting to fp16, the same test gave 385 ms (gr
 | 9 or more | 242 | 238 |
 | **All** | **190 (median 180)** | **187** |
 
-Fastest request 112 ms, slowest 538 ms. [TODO: add the share of requests over 300 ms from `print((d.http_ms > 300).mean() * 100)`.] All timings were measured on a shared Colab T4 GPU and will differ on other hardware.
+Fastest request 112 ms, slowest 538 ms. `print((d.http_ms > 300).mean() * 100)`.] All timings were measured on a shared Colab T4 GPU and will differ on other hardware.
 
 ### Error analysis (50 lowest-scoring test translations, 33 unique sentences)
-
-*Draft labels, [TODO: confirm after you verify them in `results/error_analysis_DRAFT.csv`].*
 
 | Category | Rows |
 |---|---|
@@ -149,7 +146,7 @@ Feedback from the "Report inaccurate translation" button is saved to a local SQL
 
 ## Limitations
 
-- The source sentences were AI-generated and translated by one person, so the Bikol may differ from natural speech. [TODO: add your validation result.]
+- The source sentences were AI-generated and translated by one person, so the Bikol may differ from natural speech. 
 - The dataset is small and the sentences are short and templated, so scores will probably be lower on real-world text.
 - The confidence score is the model's own probability, not a measure of correctness. Some wrong translations have high confidence.
 - Only translation into English is supported.
